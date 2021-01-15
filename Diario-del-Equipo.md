@@ -39,14 +39,45 @@ el sistema y así preveer desviaciones.
 ## ACTA 2020-03
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
-  * Acuerdo 2020-03-01: El grupo se reunió para establecer una dinámica de trabajo más especializada, diferenciando entre especialistas en front-end y especialistas en back-end para agilizar la comunicación entre los miembros.
+  * Acuerdo 2020-03-01: El grupo se reunió para establecer una dinámica de trabajo más especializada, diferenciando entre especialistas en front-end (Miguel, Francisco José y Carlos)  y especialistas en back-end (Álvaro y José Manuel) para agilizar la comunicación entre los miembros.
 
 ## ACTA 2020-04
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
-  * Acuerdo 2020-04-01: El grupo se reunió para que José Manuel Cobo Guerrero, nuestro especialista en React.js, dé una explicación de cómo trabajar con  este software, ya que lo usaremos para la implementación del proyecto, para facilitar el trabajo y aumentar la productividad
-  * Acuerdo 2020-01-02:  Se realizó una repartición de tareas entre los especialistas en back end para adaptar el proyecto a react.js
+  * Acuerdo 2020-04-01: Introducción a React.js el grupo se reunió para que José Manuel Cobo Guerrero, nuestro especialista en React.js, dé una explicación de cómo trabajar con  este software, ya que lo usaremos para la implementación del proyecto, para facilitar el trabajo y aumentar la productividad
+  * Acuerdo 2020-01-02: Preparar adaptación react.js: Se realizó una repartición de tareas entre los especialistas en back end para adaptar el proyecto a react.js
 
 
+## ACTA 2020-05:
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+  * Acuerdo 2020-05-01: Revisión de la adaptación del proyecto. El grupo comprobó que el proyecto está listo para la integración de los nuevos elementos
+  * Acuerdo 2020-05-02: Repartir mejoras a implementar. Se dividieron las tareas, principalmente las que tenia que realizar el equipo de front-end y se repartieron entre los miembros
+  * Acuerdo 2020-05-02: Fijación de fecha para tener estos cambios para preparar el M2
+
+## ACTA 2021-01:
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+  * Acuerdo 2021-01-01: Revisión de tareas. El grupo se reunió para analizar la viabilidad de las tareas descritas tras conocer más en profundidad 
+el sistema y así prever desviaciones.
+  * Acuerdo 2021-01-02: Preparación revisión. Añadir a la rama principal los cambios que estén correctos y preparar las dudas que queramos preguntar al profesor en el M2. 
+
+## ACTA 2021-02:
+* Asistentes:  Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela 
+* Acuerdos tomados:
+ * Acuerdo 2021-02-01: Reunión Front-End: Reunion de revisión y unión de los cambios realizados por el equipo de Front-End
+ * Acuerdo 2021-02-02: Revisión merge: Comprobación de que los cambios funcionan correctamente juntos y añadir al proyecto final
+
+## ACTA 2021-03:
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+ * Acuerdo 2021-02-01: Revisión proyecto a mostrar. Comprobar que el proyecto funciona correctamente para la unión con los proyectos de los otros grupos
+
+## ACTA 2021-04:
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+ * Acuerdo 2021-02-02: Hotfixes: Solucion de errores menores generados tras la union con los demás proyectos
+
+ 
 
   
