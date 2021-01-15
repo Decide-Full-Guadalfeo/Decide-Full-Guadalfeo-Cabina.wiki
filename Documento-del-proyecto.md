@@ -135,13 +135,13 @@ Si vamos a trabajar en una máquina virtual debemos descargar la versión de Vir
 * Por último escribimos `exit` para salir de postgres.
 
 * Acto seguido debemos hacer `cd decide` y debemos crear un documento llamado **local_settings.py** donde debemos introducir este código:
-`
+
 ALLOWED_HOSTS = ["*"]
 
 MODULES = [
-    'authentication',
+   'authentication',
     'base',
-    'booth',
+   'booth',
     'census',
     'mixnet',
     'postproc',
@@ -174,8 +174,9 @@ DATABASES = {
         'PORT': '5432',
     }
 }
+
 KEYBITS = 256
-`
+
 
 * A continuación debemos hacer `./manage.py makemigrations` para crear todas las migraciones necesarias para el funcionamiento del proyecto.
 * Ahora realizamos `./manage.py migrate` para realizar todas las migraciones necesarias a nuestra base de datos.
