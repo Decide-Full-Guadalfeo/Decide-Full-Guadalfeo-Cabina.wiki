@@ -1,37 +1,38 @@
 Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
 
-# Nombre del proyecto, por ejemplo: Decide-Ganimedes-Visualización
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1 o 2 según sea mañana o tarde)
-* [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/XXXX): el número asignado al proyecto (el de la URL)
+# Decide-Full-Guadalfeo-Cabina
+
+* grupo 1 
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3/M4
 ## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama)
+* [Cobo Guerrero, José Manuel](https://github.com/CoboJose)
+* [Doblado Herrero, Carlos](https://github.com/cardobherUS)
+* [Ponce Melero, Miguel](https://github.com/miguelponce82)
+* [Quintela Vela, Francisco José](https://github.com/FranQuintela)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
-* Total de reuniones presenciales: TRP
+* Total de reuniones presenciales: 0
 * Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
+* Total de tiempo empleado en reuniones presenciales: 0h
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2019-01
-(_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
-* Asistentes: A, B, C
+## ACTA 2020-01
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
-  * Acuerdo 2019-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-01-NN: redacción del acuerdo
+  * Acuerdo 2020-01-01: Elección del subsistema. El grupo se reunió para seleccionar una de las propuestas disponibles. Tras valorar los aspectos 
+    positivos y negativos de cada propuesta, el equipo se decantó por el subsistema de Cabina.
+  * Acuerdo 2020-01-02: Elección de roles del equipo. El grupo se reunió para asignar un rol a cada miembro del equipo. Estos roles quedan reflejados en 
+    el Acta de Constitución
+  * Acuerdo 2020-01-03: Mejoras a implementar. El equipo se reúne con el objetivo de definir las mejoras a implementar en el subsistema. Tras realizar 
+    una lluvia de ideas, seleccionamos las que más nos interesaron y estudiamos la viabilidad de la implementación. Finalmente se realizó una selección.
 
-## ACTA 2019-02
-* Asistentes: A, B, C
+## ACTA 2020-02
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
   * Acuerdo 2019-02-01: redacción del acuerdo
   * ..
