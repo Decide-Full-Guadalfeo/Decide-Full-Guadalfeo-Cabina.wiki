@@ -39,9 +39,9 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama) | HH | XX | YY | ZZ | II | Descripción breve 
-[Cobo Guerrero, José Manuel](https://github.com/CoboJose) | HH | XX | YY | ZZ | II | Descripción breve 
-[Doblado Herrero, Carlos](https://github.com/cardobherUS) | HH | XX | YY | ZZ | II | Descripción breve 
+[Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama) | HH | XX | YY | ZZ | II | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
+[Cobo Guerrero, José Manuel](https://github.com/CoboJose) | HH | XX | YY | ZZ | II | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
+[Doblado Herrero, Carlos](https://github.com/cardobherUS) | HH | XX | YY | ZZ | II | CSS + HTML base + Animaciones React + Avisos de votaciones 
 [Ponce Melero, Miguel](https://github.com/miguelponce82) | HH | XX | YY | ZZ | II | Descripción breve 
 [Quintela Vela, Francisco José](https://github.com/FranQuintela) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
@@ -55,9 +55,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Decide-Full-Guadalfeo-Autentificación]: breve descripción de la integración 
-* [Decide-Full-Guadalfeo-Votaciones]: breve descripción de la integración 
-* [Decide-Full-Guadalfeo-Visualización]: breve descripción de la integración
+* [Decide-Full-Guadalfeo-Autentificación](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion): breve descripción de la integración 
+* [Decide-Full-Guadalfeo-Votaciones](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones): breve descripción de la integración 
+* [Decide-Full-Guadalfeo-Visualización](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion): breve descripción de la integración
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
