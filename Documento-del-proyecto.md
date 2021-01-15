@@ -211,18 +211,46 @@ KEYBITS = 256
 * Y por último, para el despliegue de la aplicación aplicamos `./manage.py runserver`, sin embargo, si estamos en máquina virtual debemos escribir `./manage.py runserver 0.0.0.0:8000`. Esta se desplegará en [http://localhost:8000](http:/localhost:8000), teniendo así la aplicación corriendo, y cada vez que queramos ejecutar la aplicación  debemos aplicar dicho comando.
 
 ### Gestión de incidencias (1.500 palabras aproximadamente)
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+En esta apartado describiremos el proceso de gestión de incidencias, tanto las internas del equipo de desarrollo como las externas que se produzcan por petición de otro equipo o del cliente del sistema. También definiremos el proceso de gestión de “issues” o tareas por tener un tratamiento similar a través de la herramienta “Trello”.
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+**Incidencias Internas:**
+Como procedimiento común a todas las incidencias se establece que serán comunicadas de forma breve al equipo a través de los medios de comunicación convenientes. Tras esto se procede a su asignación al miembro más adecuado para su correcta resolución y  depuración, ya sea por experiencia en esa funcionalidad o por disponibilidad en cuanto a carga de trabajo pendiente.
 
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+Además de esto consideramos varios procesos de gestión de incidencias en función de la gravedad de la incidencia.
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
+* Incidencia grave: consideramos grave como incidencias que impiden el uso de una funcionalidad o la continuidad de la implementación de otra.
+Proceso: Se utilizará Trello para registrar las incidencias siguiendo el formato de incidencia establecido. Se gestionará como una tarea más de un Tablero Kanban, pasando por lo estados To Do, Doing, Review y Done.
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+* Incidencia moderada: gravedad moderada implica un comportamiento no ideal que dificulta el uso o la implementación de otra funcionalidad.
+Proceso: Se comunicará al equipo y el desarrollador más experimentado en la funcionalidad donde surgió la incidencia decidirá si es necesario registrarla o tratarla como una incidencia leve.
+
+* Incidencia leve: bugs localizados, errores de estilo y visualización, cambios que requieran poco trabajo para ser solucionados.
+Proceso: se comunicará al miembro responsable de la funcionalidad donde surgió la incidencia para que lo gestione. No es necesario registrarla.
+
+* Incidencia externa: pueden ser de cualquier tipo de gravedad pero estos dependen de la integración con otro módulo distinto al nuestro.
+Proceso: se realizará el mismo proceso que en las otras incidencias en función de la gravedad considerada y se informará a uno de los representantes del equipo para que se la comunique al equipo responsable del módulo afectado.
+
+
+PLACEHOLDER EJEMPLOS DE INCIDENCIAS 
+
+**Incidencias externas:.**
+Consideramos incidencias externas aquellas que surgen fuera de nuestro equipo de desarollo, ya sea desde los equipos responsables de otros módulos o del cliente del sistema.
+El procedimiento es similar al de las incidencias externas a excepción de algunos detalles:
+Todas las incidencias registradas deben ser etiquetadas también como “Integración” si surgen de la incompatibilidad con otros módulos o como “Peticiones” si surgen del cliente.
+Todas las incidencias externas deben ser comunicadas a los representantes del equipo para gestionar la comunicación con los otros módulos correctamente.    
+
+PLACEHOLDER EJEMPLOS DE INCIDENCIAS 
+
+**Tareas:**
+Para la gestión de las tareas se utiliza un modelo de tablero Kanban a través de la herramienta Trello, con una distribución típica de columnas de nombre “Backlog”, “To Do”, “Doing”, “Review” y “Done”.
+* “Backlog”: se utiliza como punto de referencia de los incrementos pues contiene el equivalente a las tareas épicas de Scrum. 
+* “Done”: todas las subtareas definidas a raíz de las épicas comienzan aquí y solo pasan al siguiente estado cuando el usuario asignado a esa tarea comienza con su implementación.
+* “Doing”: una tarea en esta columna quiere decir que está siendo desarrollada actualmente, en el momento en que se termina debe pasar inmediatamente a “Review” para no entorpecer la visión general del estado del proyecto. También puede pasar a “Review” si la tarea está bloqueada, tanto por dependencias con otras o por incapacidad del desarrollador.
+* “Review”: las tareas en este estado tienen dos opciones, volver al estado anterior si se considera que no ha cumplido la funcionalidad establecida o pasar al estado “Done” si el equipo o el encargado de revisar dicha tarea considera que cumple correctamente lo esperado.
+* “Done”: este es el estado final, representa una tarea terminada, revisada y aprobada. En caso de que sea necesario cambiar algo relacionado con una tarea en “Done” debería crearse otra tarea asociada a ésta pero en ningún caso cambiarla a un estado previo.
+
+PLACEHOLDER EJEMPLOS DE TAREA 
+
 
 ### Gestión del código fuente (1.500 palabras aproximadamente)
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
