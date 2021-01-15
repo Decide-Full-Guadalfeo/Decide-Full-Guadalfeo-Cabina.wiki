@@ -35,7 +35,7 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
   * Acuerdo 2020-02-01: Revisión de tareas. El grupo se reunió para analizar la viabilidad de las tareas descritas tras conocer más en profundidad 
-el sistema y así preveer desviaciones.
+el sistema y así prever desviaciones.
 ## ACTA 2020-03
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
@@ -53,7 +53,7 @@ el sistema y así preveer desviaciones.
 * Acuerdos tomados:
   * Acuerdo 2020-05-01: Revisión de la adaptación del proyecto. El grupo comprobó que el proyecto está listo para la integración de los nuevos elementos
   * Acuerdo 2020-05-02: Repartir mejoras a implementar. Se dividieron las tareas, principalmente las que tenia que realizar el equipo de front-end y se repartieron entre los miembros
-  * Acuerdo 2020-05-02: Fijación de fecha para tener estos cambios para preparar el M2
+  * Acuerdo 2020-05-03: Fijación de fecha para tener estos cambios para preparar el M2
 
 ## ACTA 2021-01:
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
@@ -71,13 +71,32 @@ el sistema y así prever desviaciones.
 ## ACTA 2021-03:
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
-  * Acuerdo 2021-02-01: Revisión proyecto a mostrar. Comprobar que el proyecto funciona correctamente para la unión con los proyectos de los otros grupos
+  * Acuerdo 2021-03-01: Revisión proyecto a mostrar. Comprobar que el proyecto funciona correctamente para la unión con los proyectos de los otros grupos
 
 ## ACTA 2021-04:
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
-  *  Acuerdo 2021-02-02: Hotfixes: Solucion de errores menores generados tras la union con los demás proyectos
+  *  Acuerdo 2021-04-01: Hotfixes: Solucion de errores menores generados tras la union con los demás proyectos
 
- 
+## ACTA 2021-05:
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+  *  Acuerdo 2021-05-01: Aprendizaje sobre tests: Reunión para conocer entre todos como realizar los tests
+  *  Acuerdo 2021-05-02:Preparación tests: Reunión para organizar qué tests hacer y quién va a realizar cada test
+
+## ACTA 2021-06:
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+  *  Acuerdo 2021-06-01: Aprendizaje sobre tests: Reunión para conocer entre todos como realizar los tests
+  *  Acuerdo 2021-06-02:Preparación tests: Reunión para organizar qué tests hacer y quién va a realizar cada test
+
+## ACTA 2021-07: 
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+  *  Acuerdo 2021-07-01: Preparación documentación final: Reunión para organización de la documentación y repartir la parte restante de la misma
+
+
+  
+
 
   
