@@ -64,7 +64,25 @@ El motivo de la integración con estos equipos específicos fue debido al conoci
 La integración de nuestro subsistema con el resto ha se ha realizado en un repositorio general dentro de la organización llamado Decide-Full-Guadalfeo-General. Cada subsistema tiene una rama en la cuál han ido integrando aquellos cambios significativos que han implementado. Se concretó una fecha específica de entrega para la unión de todos los subsistemas, y mediante "Pull Request" han ido integrando el trabajo realizado dentro de la rama Develop para mitigar posibles conflictos, resolviendo los mismos mediante ramas hotfixes y finalmente subiendo todos los subsistemas unidos y en funcionamiento a la rama master.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-El proyecto realizado, "Decide-Full-Guadalfeo", consiste en un sistema de votaciones orientado al mundo escolar, pero sobre todo universitario. Sirve para facilitar la elección de los delegados dentro de los centros de enseñanza, los delegados de cada curso escolar y titulación y los candidatos a la delegación de alumnos. Dentro de este sistema podemos distinguir entre dos tipos de votaciones: votaciones primarias y votaciones generales. Dentro de las votaciones primarias 
+El proyecto realizado, "Decide-Full-Guadalfeo", consiste en un sistema de votaciones orientado al mundo escolar, pero sobre todo universitario. Sirve para facilitar la elección de los delegados dentro de los centros de enseñanza, los delegados de cada curso escolar y titulación y los candidatos a la delegación de alumnos. Dentro de este sistema podemos distinguir entre dos tipos de votaciones: votaciones primarias y votaciones generales. Es un sistema donde el voto es secreto y seguro, ya que cada voto es encriptado. Es un sistema desarrollado en subsistemas llamados módulos. 
+
+Este sistema lo componen 8 módulos completamente independientes, pero están conectados entre sí mediante el uso de APIs. Para este proyecto hemos implementado mejoras en 4 de ellos. A continuación vamos a explicar el funcionamiento de cada módulo, adquirido a partir de [este enlace](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md).
+
+**Autenticación:** Este subsistema es el encargado de la identificación por parte de los usuarios para poder acceder a las distintas votaciones que tiene asociadas dicho usuario. También, si fuese necesario, se encargará del registro de los usuarios.
+
+**Censo:**  Es el encargado de asociar a los distintos usuarios a las votaciones correspondientes.
+
+**Votaciones:** Su funcionalidad principal es la definición de los tipos de votaciones, ya sea generales o primarias, las preguntas dentro de cada votación y la administración de las candidaturas.
+
+**Cabina de votación:** Es la encargada de la interfaz para la votación, es decir de la parte visual en todo el proceso de votación desde que el usuario se registra hasta el envío de la votación.
+
+**Almacenamiento de votos (cifrados):** Los votos se almacenan cifrados en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto porque el voto estará cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no
+
+**Recuento / MixNet:** Este subsistema es el encargado de la parte criptográfica de la votación. Es decir, se encarga del proceso de la recogida del voto, la encriptación del mismo y el envío y desencriptación del mismo a la hora del recuento de los votos. Por lo tanto no habrá forma de saber qué ha votado cada usuario.
+
+**Post-procesado:** Esta cabina se encarga del recuento de los votos, siendo los encargados de recoger los datos obtenidos y transformarlo a un resultado coherente y legible, dando a conocer también a la persona ganadora de dicha votación. 
+
+**Visualización de resultados:** Este último subsistema es el encargado de la visualización de todos los datos recibidos por post-procesado y mostrarlos de una manera clara y limpia.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Para la realización del proyecto debemos diferenciar entre los distintos aspectos propuestos y el desarrollo de las mismas.
