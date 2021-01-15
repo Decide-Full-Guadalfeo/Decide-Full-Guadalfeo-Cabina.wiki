@@ -65,18 +65,18 @@ el sistema y así prever desviaciones.
 ## ACTA 2021-02:
 * Asistentes:  Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela 
 * Acuerdos tomados:
- * Acuerdo 2021-02-01: Reunión Front-End: Reunion de revisión y unión de los cambios realizados por el equipo de Front-End
- * Acuerdo 2021-02-02: Revisión merge: Comprobación de que los cambios funcionan correctamente juntos y añadir al proyecto final
+  * Acuerdo 2021-02-01: Reunión Front-End: Reunion de revisión y unión de los cambios realizados por el equipo de Front-End
+  * Acuerdo 2021-02-02: Revisión merge: Comprobación de que los cambios funcionan correctamente juntos y añadir al proyecto final
 
 ## ACTA 2021-03:
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
- * Acuerdo 2021-02-01: Revisión proyecto a mostrar. Comprobar que el proyecto funciona correctamente para la unión con los proyectos de los otros grupos
+  * Acuerdo 2021-02-01: Revisión proyecto a mostrar. Comprobar que el proyecto funciona correctamente para la unión con los proyectos de los otros grupos
 
 ## ACTA 2021-04:
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
- * Acuerdo 2021-02-02: Hotfixes: Solucion de errores menores generados tras la union con los demás proyectos
+  *  Acuerdo 2021-02-02: Hotfixes: Solucion de errores menores generados tras la union con los demás proyectos
 
  
 
