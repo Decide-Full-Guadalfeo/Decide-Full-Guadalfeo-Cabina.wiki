@@ -54,16 +54,30 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
+Equipos con los que se ha integrado: 
 * [Decide-Full-Guadalfeo-Autentificación](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion): breve descripción de la integración 
 * [Decide-Full-Guadalfeo-Votaciones](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones): breve descripción de la integración 
 * [Decide-Full-Guadalfeo-Visualización](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion): breve descripción de la integración
 
+El motivo de la integración con estos equipos específicos fue debido al conocimiento de su forma de trabajo y la calidad del mismo, así como relaciones personales establecidas en los años anteriores entre algunos miembros de los mismos. Gracias a esto la comunicación durante todo el proyecto ha sido continua y fluida, facilitando así conflictos a la hora de integrar los subsistemas y siendo el trabajo mucho más ameno.
+
+La integración de nuestro subsistema con el resto ha se ha realizado en un repositorio general dentro de la organización llamado Decide-Full-Guadalfeo-General. Cada subsistema tiene una rama en la cuál han ido integrando aquellos cambios significativos que han implementado. Se concretó una fecha específica de entrega para la unión de todos los subsistemas, y mediante "Pull Request" han ido integrando el trabajo realizado dentro de la rama Develop para mitigar posibles conflictos, resolviendo los mismos mediante ramas hotfixes y finalmente subiendo todos los subsistemas unidos y en funcionamiento a la rama master.
+
 ### Descripción del sistema (1.500 palabras aproximadamente)
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+El proyecto realizado, "Decide-Full-Guadalfeo", consiste en un sistema de votaciones orientado al mundo escolar, pero sobre todo universitario. Sirve para facilitar la elección de los delegados dentro de los centros de enseñanza, los delegados de cada curso escolar y titulación y los candidatos a la delegación de alumnos. Dentro de este sistema podemos distinguir entre dos tipos de votaciones: votaciones primarias y votaciones generales. Dentro de las votaciones primarias 
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
+Para la realización del proyecto debemos diferenciar entre los distintos aspectos propuestos y el desarrollo de las mismas.
+
+* **Reuniones:** Al comienzo del desarrollo del proyecto se realizaron reuniones para la decisión de los incrementos a implementar y el reparto de los mismos a los diferentes miembros del grupo. En dicha reunión se vieron que incrementos eran viables implementar y cuál era la dificultad de los mismos, decidiendo así en grupo los incrementos finales. Acto seguido decidimos tener reuniones semanales para ver el proceso y evolución de la implementación de cada integrante y plantear posibles dudas o conflictos. Todas estas reuniones se realizaron a través de la plataforma virtual "Discord", debido a la imposibilidad de las reuniones físicas. Además siempre estábamos en constante contacto a través de la plataforma "WhatsApp".
+
+* **Creación de Issues:** Una vez decidimos los incrementos que íbamos a realizar, se llevó a cabo una división de los mismos a los integrantes y todas fueron apuntadas y repartidas a los distintos integrantes dentro de la herramienta "Trello", siendo una herramienta intuitiva y muy utilizada por los integrantes del grupo. Esta era otra forma de ver el proceso de los integrantes y del proyecto en sí sin necesidad de reunirse. La forma de nombrar una tarea sería "id nombre tarea", creándose estas en la sección "Backlog", a las cuales agenciamos subtareas, siendo "id_tarea.id nombre subtarea", siendo estas las asociadas a cada integrante, creándose las mismas en la sección "To Do".
+
+* **Creación de Ramas:** Una vez las tareas fueron asociadas a cada integrante, decidimos realizar una task por cada funcionalidad que fuésemos a implementar, de esta forma el nombre de la task sería "TASKXX_nombre_funcionalidad". Todas estas ramas se obtienen a partir de las rama "develop", para no tener errores en la rama "main". Esta asignación de ramas nos será muy útil ya que podemos acceder al código de una funcionalidad específica si la necesitamos en algún momento.
+
+* **Desarrollo de la funcionalidad:**  Una vez comenzada la tarea, esta se debe cambiar en "Trello" a la sección "Doing" y el integrante trabajará individualmente en la misma, o si no es capaz de resolverlo puede pedir ayuda a algún integrante del equipo. Este podrá ir realizando commits a su rama de los avances que vaya consiguiendo hasta la finalización de la misma.
+
+* **Pull Request:** Una vez implementada la funcionalidad se realizará un "Pull Request" de la rama "develop" a la rama "TASKXX_nombre_funcionalidad", para resolver todos los posibles conflictos dentro de nuestra rama y que así no afecte a "develop". Una vez resueltos todos los conflictos, realizaremos "Pull Request" desde la rama "TASKXX_nombre_funcionalidad" a la rama "develop". Si encuentra conflictos o dudas a la hora de realizar "Pull Request" dentro de la rama "develop", podrá solicitar ayuda a los integrantes del grupo para entre todos poder solucionar los conflictos.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
