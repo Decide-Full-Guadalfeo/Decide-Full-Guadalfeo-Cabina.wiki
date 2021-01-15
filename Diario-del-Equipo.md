@@ -44,7 +44,7 @@ el sistema y así preveer desviaciones.
 ## ACTA 2020-04
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
-  * Acuerdo 2020-04-01: El grupo se reunió para que José Manuel Cobo Guerrero, nuestro especialista en React.js,en el software que usaremos para la implementación del proyecto, de una explicación de cómo trabajar con esta tecnología, para que todos estuviéramos preparados para realizar nuestros avances en el proyecto.
+  * Acuerdo 2020-04-01: El grupo se reunió para que José Manuel Cobo Guerrero, nuestro especialista en React.js, dé una explicación de cómo trabajar con  este software, ya que lo usaremos para la implementación del proyecto, para facilitar el trabajo y aumentar la productividad
   * Acuerdo 2020-01-02:  Se realizó una repartición de tareas entre los especialistas en back end para adaptar el proyecto a react.js
 
 
