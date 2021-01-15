@@ -98,7 +98,11 @@ Para la realización del proyecto debemos diferenciar entre los distintos aspect
 * **Pull Request:** Una vez implementada la funcionalidad se realizará un "Pull Request" de la rama "develop" a la rama "TASKXX_nombre_funcionalidad", para resolver todos los posibles conflictos dentro de nuestra rama y que así no afecte a "develop". Una vez resueltos todos los conflictos, realizaremos "Pull Request" desde la rama "TASKXX_nombre_funcionalidad" a la rama "develop". Si encuentra conflictos o dudas a la hora de realizar "Pull Request" dentro de la rama "develop", podrá solicitar ayuda a los integrantes del grupo para entre todos poder solucionar los conflictos.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+En nuestro equipo de desarrollo se han utilizado diversos entornos de desarrollo, los cuales vamos a exponer a continuación:
+
+* Hay un integrante del grupo que ha utilizado una máquina virtual para el desarrollo del proyecto, en concreto VirtualBox 6.1 con Ubuntu 20.04 live server, utilizando la versión de Python 3.8.5 como lenguaje y Visual Studio Code para programar.
+
+* El resto de integrantes han realizado una partición en sus dispositivos y han utilizado Ubuntu 20.04 de forma nativa en sus ordenadores, utilizando todos la versión de Python 3.8.5 como lenguaje y Visual Studio Code para programar.
 
 ### Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
