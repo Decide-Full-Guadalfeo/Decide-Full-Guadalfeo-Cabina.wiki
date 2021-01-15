@@ -3,15 +3,16 @@
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3/M4
-## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
-* [Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama), X
-* [Cobo Guerrero, José Manuel](https://github.com/CoboJose), X
-* [Doblado Herrero, Carlos](https://github.com/cardobherUS), X
-* [Ponce Melero, Miguel](https://github.com/miguelponce82), X
-* [Quintela Vela, Francisco José](https://github.com/FranQuintela), X
+## Miembros del equipo
+* [Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama), Implicación: 10
+* [Cobo Guerrero, José Manuel](https://github.com/CoboJose), Implicación: 9
+* [Doblado Herrero, Carlos](https://github.com/cardobherUS), Implicación: 9
+* [Ponce Melero, Miguel](https://github.com/miguelponce82), Implicación: 8
+* [Quintela Vela, Francisco José](https://github.com/FranQuintela), Implicación: 9
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/loquesea) 
+* [Repositorio del código del subsistema Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina) 
+* [Repositorio del código de Decide-Full-Guadalfeo](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General)
 * [sistema desplegado](https://loquesea.com.es) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
