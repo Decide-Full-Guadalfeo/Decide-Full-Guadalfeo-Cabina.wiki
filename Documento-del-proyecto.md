@@ -219,16 +219,16 @@ Como procedimiento común a todas las incidencias se establece que serán comuni
 Además de esto consideramos varios procesos de gestión de incidencias en función de la gravedad de la incidencia.
 
 * Incidencia grave: consideramos grave como incidencias que impiden el uso de una funcionalidad o la continuidad de la implementación de otra.
-Proceso: Se utilizará Trello para registrar las incidencias siguiendo el formato de incidencia establecido. Se gestionará como una tarea más de un Tablero Kanban, pasando por lo estados To Do, Doing, Review y Done.
+* Proceso: Se utilizará Trello para registrar las incidencias siguiendo el formato de incidencia establecido. Se gestionará como una tarea más de un Tablero Kanban, pasando por lo estados To Do, Doing, Review y Done.
 
 * Incidencia moderada: gravedad moderada implica un comportamiento no ideal que dificulta el uso o la implementación de otra funcionalidad.
-Proceso: Se comunicará al equipo y el desarrollador más experimentado en la funcionalidad donde surgió la incidencia decidirá si es necesario registrarla o tratarla como una incidencia leve.
+* Proceso: Se comunicará al equipo y el desarrollador más experimentado en la funcionalidad donde surgió la incidencia decidirá si es necesario registrarla o tratarla como una incidencia leve.
 
 * Incidencia leve: bugs localizados, errores de estilo y visualización, cambios que requieran poco trabajo para ser solucionados.
-Proceso: se comunicará al miembro responsable de la funcionalidad donde surgió la incidencia para que lo gestione. No es necesario registrarla.
+* Proceso: se comunicará al miembro responsable de la funcionalidad donde surgió la incidencia para que lo gestione. No es necesario registrarla.
 
 * Incidencia externa: pueden ser de cualquier tipo de gravedad pero estos dependen de la integración con otro módulo distinto al nuestro.
-Proceso: se realizará el mismo proceso que en las otras incidencias en función de la gravedad considerada y se informará a uno de los representantes del equipo para que se la comunique al equipo responsable del módulo afectado.
+* Proceso: se realizará el mismo proceso que en las otras incidencias en función de la gravedad considerada y se informará a uno de los representantes del equipo para que se la comunique al equipo responsable del módulo afectado.
 
 
 PLACEHOLDER EJEMPLOS DE INCIDENCIAS 
