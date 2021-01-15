@@ -104,6 +104,87 @@ En nuestro equipo de desarrollo se han utilizado diversos entornos de desarrollo
 
 * El resto de integrantes han realizado una partición en sus dispositivos y han utilizado Ubuntu 20.04 de forma nativa en sus ordenadores, utilizando todos la versión de Python 3.8.5 como lenguaje y Visual Studio Code para programar.
 
+Por otro lado, cada miembro del equipo en su entorno de desarrollo ha tenido que implementar una serie de dependencias para el correcto funcionamiento y despliegue de la aplicación, estas dependencias son las siguientes:
+
+*Django en la versión 2.0
+*Pycryptodome en la versión 3.6.6
+*Django REST Framework en la versión 3.7.7
+*Django Cors Headers en la versión 2.1.0
+*Requests en la versión 2.18.4
+*Django Filter en la versión 1.1.0
+*Pyscopg2 Binary en la versión 2.7.4
+*Django REST Swagger en la versión 2.2.0
+*Coverage en la versión 4.5.2
+*Jsonnet en la versión 0.12.1
+*Django Heroku
+*Y por último Gunicorn
+
+Todas estas dependencias nos permiten poder trabajar el código y su despliegue en local, y a su vez el desarrollo de pruebas para medir la cobertura de las mismas. Por otra parte nos permite el despliegue en Heroku.
+
+A continuación vamos a explicar todo el proceso de instalación hasta el funcionamiento de nuestro sistema:
+
+Si vamos a trabajar en una máquina virtual debemos descargar la versión de VirtualBox 6.1 y tener la imagen de Ubuntu 20.04 live server. Si por lo contrario, vamos a trabajar de forma nativa, si nuestro sistema no es Ubuntu, debemos realizar una partición en nuestro dispositivo e implementar el sistema operativo Ubuntu 20.04. Una vez realizados estos pasos entramos en nuestra consola y aplicamos los siguientes comandos dentro de una carpeta creada en el escritorio: `sudo apt install git`, acto seguido introducimos `apt install python3-pip`.
+*Primero para obtener nuestro proyecto deberás introducir: `git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General.git`.
+*A continuación realizamos un entorno virtual de la siguiente manera `python3 -m env nombreEntorno`.
+*Una vez creado debemos entrar en el mismo realizando `source nombreEntorno/bin/activate`, y una vez dentro acceder a la carpeta donde se encuentra nuestro repositorio aplicando `cd Decide-Full-GuadalFeo_General`.
+*Acto seguido debemos instalar todas las dependencias nombradas anteriormente, mediante el comando `pip install -r requirements.txt`.
+*Una vez aplicado todo esto debemos realizar `pip install postgres` para poder crear nuestro usuario y base de datos asociada.
+*A continuación aplicamos `sudo su - postgres`.
+*Para crear a nuestro usuario escribimos `psql -c "create user decide with password 'decide'"`, creando así nuestro usuario.
+*A continuación `psql -c "create database decide owner decide"`, para crear la base de datos asociada a nuestro usuario.
+*Por último escribimos `exit` para salir de postgres.
+
+*Acto seguido debemos hacer `cd decide` y debemos crear un documento llamado **local_settings.py** donde debemos introducir este código:
+`
+ALLOWED_HOSTS = ["*"]
+
+# Modules in use, commented modules that you won't use
+MODULES = [
+    'authentication',
+    'base',
+    'booth',
+    'census',
+    'mixnet',
+    'postproc',
+    'store',
+    'visualizer',
+    'voting',
+]
+
+APIS = {
+    'authentication': 'http://localhost:8000',
+    'base': 'http://localhost:8000',
+    'booth': 'http://localhost:8000',
+    'census': 'http://localhost:8000',
+    'mixnet': 'http://localhost:8000',
+    'postproc': 'http://localhost:8000',
+    'store': 'http://localhost:8000',
+    'visualizer': 'http://localhost:8000',
+    'voting': 'http://localhost:8000',
+}
+
+BASEURL = 'http://localhost:8000'
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decide',
+        'USER': 'decide',
+        'PASSWORD': 'decide',
+        'HOST': '127.0.0.1',
+        'PORT': '5432',
+    }
+}
+
+# number of bits for the key, all auths should use the same number of bits
+KEYBITS = 256
+`
+
+*A continuación debemos hacer `./manage.py makemigrations` para crear todas las migraciones necesarias para el funcionamiento del proyecto.
+*Ahora realizamos `./manage.py migrate` para realizar todas las migraciones necesarias a nuestra base de datos.
+*A continuación, para acceder a la parte de admin de la aplicación y poder crear usuarios debemos realizar `./manage.py createsuperuser`, y completamos todos los campos
+*Y por último, para el despliegue de la aplicación aplicamos `./manage.py runserver`, sin embargo, si estamos en máquina virtual debemos escribir `./manage.py runserver 0.0.0.0:8000`. Esta se desplegará en [http://localhost:8000](http:/localhost:8000), teniendo así la aplicación corriendo, y cada vez que queramos ejecutar la aplicación  debemos aplicar dicho comando.
+
 ### Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
