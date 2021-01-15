@@ -138,7 +138,6 @@ Si vamos a trabajar en una máquina virtual debemos descargar la versión de Vir
 `
 ALLOWED_HOSTS = ["*"]
 
-# Modules in use, commented modules that you won't use
 MODULES = [
     'authentication',
     'base',
@@ -175,8 +174,6 @@ DATABASES = {
         'PORT': '5432',
     }
 }
-
-# number of bits for the key, all auths should use the same number of bits
 KEYBITS = 256
 `
 
