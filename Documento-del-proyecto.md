@@ -1,0 +1,139 @@
+El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases.
+
+Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1 o 2, mañana o tarde), curso académico, nombre del proyecto (deliberaciones, almacenamiento,...) e ID de ópera. Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en una página del [wiki](https://1984.lsi.us.es/wiki-egc/) de la asignatura.  
+
+Debe ser un documento elaborado en formato [wiki]. 
+
+Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
+
+Este curso se recomienda que el documento se aloje o bien en el [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/) o bien en el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. 
+
+Tenga en cuenta los siguientes comentarios generales: 
+
+* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
+* Todas las figuras deben tener una leyenda y deben ser referenciadas y explicadas en el cuerpo del texto del documento
+* Evitar repetir la misma información en varios sitios. En un informe técnico se debe intentar contar las cosas en un solo sitio salvo el resumen, introducción y conclusiones en donde es frecuente repetir información y, en caso de tener que repetir algo para aclarar la lectura del texto se debe poner una referencia al sitio principal donde se dan detalles del asunto en cuestión. Ejemplo: Como se explica en la Sección X, el entorno de desarrollo que se usa en el proyecto es ZZZZ.
+
+* Debe quedar clara, en cada bloque, la diferencia entre:
+  * el **proceso abstracto** de gestión definido
+  * la **herramienta** que da soporte e implementa  dicho proceso y cómo se usa dicha herramienta
+  * la posible descripción de la **instalación** de dicha herramienta si es que fuera relevante y necesario. En muchos casos podría ser más práctico poner un vídeo y poner un enlace al mismo describiendo estos pasos.
+  * **evidencias** de que ha seguido el proceso descrito con las herramientas descritas en su propio proyecto 
+  * lecciones aprendidas si las hubiera. En este apartado se pueden poner reflexiones y lecciones aprendidas. Se hizo algo de una forma y se ha visto que, tal vez, hubiera sido mejor hacerlo de otro modo, por ejemplo. 
+
+En el proceso abstracto se define la norma de uso del proceso sin especificar nada concreto con respecto a una herramienta determinada (e.g. Git). En la parte de cómo dar soporte a ese proceso con una herramienta determinada se especifican detalles de cómo dar soporte al proceso abstracto con la herramienta. Por último, en las evidencias se deben enlazar a partes del repositorio de su proyecto donde se pueda ver que ha seguido los procesos y herramientas descritos. Recuerde que **Las herramientas son medios que dan soporte a un proceso, no son el proceso**.
+
+* Pensar en todo momento que el documento debería ser comprensible por otros compañeros vuestros que no hayan hecho el 
+trabajo. En muchos los casos esto no suele ser así y el documento suele dar por asumidos muchos conocimientos y  no pone referencias a dónde buscar más información.
+
+# Apartados del documento 
+
+El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
+
+## Resumen ejecutivo (800 palabras aproximadamente)
+Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+
+### Indicadores del proyecto
+
+(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
+
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
+[Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama) | HH | 17 | YY | 6 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
+[Cobo Guerrero, José Manuel](https://github.com/CoboJose) | HH | 5 | YY | 7 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
+[Doblado Herrero, Carlos](https://github.com/cardobherUS) | HH | 11 | 237 | 6 | 7,7 | CSS + HTML base + Animaciones envío votación + Alertas de votaciones + Cambio de Idioma + Documentación.
+[Ponce Melero, Miguel](https://github.com/miguelponce82) | HH | 9 | YY | 7 | 3,2 | Descripción breve 
+[Quintela Vela, Francisco José](https://github.com/FranQuintela) | HH | 12 | YY | 6 | 12,7 | Descripción breve 
+**TOTAL** | tHH  | 54 | tYY | 32 | 42 | Descripción breve 
+
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
+  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
+  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+  * Test: solo contar los test realizados por el equipo nuevos
+  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+### Integración con otros equipos
+Equipos con los que se ha integrado: 
+* [Decide-Full-Guadalfeo-Autentificación](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion): breve descripción de la integración 
+* [Decide-Full-Guadalfeo-Votaciones](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones): breve descripción de la integración 
+* [Decide-Full-Guadalfeo-Visualización](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion): breve descripción de la integración
+
+El motivo de la integración con estos equipos específicos fue debido al conocimiento de su forma de trabajo y la calidad del mismo, así como relaciones personales establecidas en los años anteriores entre algunos miembros de los mismos. Gracias a esto la comunicación durante todo el proyecto ha sido continua y fluida, facilitando así conflictos a la hora de integrar los subsistemas y siendo el trabajo mucho más ameno.
+
+La integración de nuestro subsistema con el resto ha se ha realizado en un repositorio general dentro de la organización llamado Decide-Full-Guadalfeo-General. Cada subsistema tiene una rama en la cuál han ido integrando aquellos cambios significativos que han implementado. Se concretó una fecha específica de entrega para la unión de todos los subsistemas, y mediante "Pull Request" han ido integrando el trabajo realizado dentro de la rama Develop para mitigar posibles conflictos, resolviendo los mismos mediante ramas hotfixes y finalmente subiendo todos los subsistemas unidos y en funcionamiento a la rama master.
+
+### Descripción del sistema (1.500 palabras aproximadamente)
+El proyecto realizado, "Decide-Full-Guadalfeo", consiste en un sistema de votaciones orientado al mundo escolar, pero sobre todo universitario. Sirve para facilitar la elección de los delegados dentro de los centros de enseñanza, los delegados de cada curso escolar y titulación y los candidatos a la delegación de alumnos. Dentro de este sistema podemos distinguir entre dos tipos de votaciones: votaciones primarias y votaciones generales. Es un sistema donde el voto es secreto y seguro, ya que cada voto es encriptado. Es un sistema desarrollado en subsistemas llamados módulos. 
+
+Este sistema lo componen 8 módulos completamente independientes, pero están conectados entre sí mediante el uso de APIs. Para este proyecto hemos implementado mejoras en 4 de ellos. A continuación vamos a explicar el funcionamiento de cada módulo, adquirido a partir de [este enlace](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md).
+
+**Autenticación:** Este subsistema es el encargado de la identificación por parte de los usuarios para poder acceder a las distintas votaciones que tiene asociadas dicho usuario. También, si fuese necesario, se encargará del registro de los usuarios.
+
+**Censo:**  Es el encargado de asociar a los distintos usuarios a las votaciones correspondientes.
+
+**Votaciones:** Su funcionalidad principal es la definición de los tipos de votaciones, ya sea generales o primarias, las preguntas dentro de cada votación y la administración de las candidaturas.
+
+**Cabina de votación:** Es la encargada de la interfaz para la votación, es decir de la parte visual en todo el proceso de votación desde que el usuario se registra hasta el envío de la votación.
+
+**Almacenamiento de votos (cifrados):** Los votos se almacenan cifrados en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto porque el voto estará cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no
+
+**Recuento / MixNet:** Este subsistema es el encargado de la parte criptográfica de la votación. Es decir, se encarga del proceso de la recogida del voto, la encriptación del mismo y el envío y desencriptación del mismo a la hora del recuento de los votos. Por lo tanto no habrá forma de saber qué ha votado cada usuario.
+
+**Post-procesado:** Esta cabina se encarga del recuento de los votos, siendo los encargados de recoger los datos obtenidos y transformarlo a un resultado coherente y legible, dando a conocer también a la persona ganadora de dicha votación. 
+
+**Visualización de resultados:** Este último subsistema es el encargado de la visualización de todos los datos recibidos por post-procesado y mostrarlos de una manera clara y limpia.
+
+### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+Para la realización del proyecto debemos diferenciar entre los distintos aspectos propuestos y el desarrollo de las mismas.
+
+* **Reuniones:** Al comienzo del desarrollo del proyecto se realizaron reuniones para la decisión de los incrementos a implementar y el reparto de los mismos a los diferentes miembros del grupo. En dicha reunión se vieron que incrementos eran viables implementar y cuál era la dificultad de los mismos, decidiendo así en grupo los incrementos finales. Acto seguido decidimos tener reuniones semanales para ver el proceso y evolución de la implementación de cada integrante y plantear posibles dudas o conflictos. Todas estas reuniones se realizaron a través de la plataforma virtual "Discord", debido a la imposibilidad de las reuniones físicas. Además siempre estábamos en constante contacto a través de la plataforma "WhatsApp".
+
+* **Creación de Issues:** Una vez decidimos los incrementos que íbamos a realizar, se llevó a cabo una división de los mismos a los integrantes y todas fueron apuntadas y repartidas a los distintos integrantes dentro de la herramienta "Trello", siendo una herramienta intuitiva y muy utilizada por los integrantes del grupo. Esta era otra forma de ver el proceso de los integrantes y del proyecto en sí sin necesidad de reunirse. La forma de nombrar una tarea sería "id nombre tarea", creándose estas en la sección "Backlog", a las cuales agenciamos subtareas, siendo "id_tarea.id nombre subtarea", siendo estas las asociadas a cada integrante, creándose las mismas en la sección "To Do".
+
+* **Creación de Ramas:** Una vez las tareas fueron asociadas a cada integrante, decidimos realizar una task por cada funcionalidad que fuésemos a implementar, de esta forma el nombre de la task sería "TASKXX_nombre_funcionalidad". Todas estas ramas se obtienen a partir de las rama "develop", para no tener errores en la rama "main". Esta asignación de ramas nos será muy útil ya que podemos acceder al código de una funcionalidad específica si la necesitamos en algún momento.
+
+* **Desarrollo de la funcionalidad:**  Una vez comenzada la tarea, esta se debe cambiar en "Trello" a la sección "Doing" y el integrante trabajará individualmente en la misma, o si no es capaz de resolverlo puede pedir ayuda a algún integrante del equipo. Este podrá ir realizando commits a su rama de los avances que vaya consiguiendo hasta la finalización de la misma.
+
+* **Pull Request:** Una vez implementada la funcionalidad se realizará un "Pull Request" de la rama "develop" a la rama "TASKXX_nombre_funcionalidad", para resolver todos los posibles conflictos dentro de nuestra rama y que así no afecte a "develop". Una vez resueltos todos los conflictos, realizaremos "Pull Request" desde la rama "TASKXX_nombre_funcionalidad" a la rama "develop". Si encuentra conflictos o dudas a la hora de realizar "Pull Request" dentro de la rama "develop", podrá solicitar ayuda a los integrantes del grupo para entre todos poder solucionar los conflictos.
+
+### Entorno de desarrollo (800 palabras aproximadamente)
+debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+
+### Gestión de incidencias (1.500 palabras aproximadamente)
+se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+
+La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+
+Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+
+Céntrese en los aspectos particulares de su proyecto en concreto:
+* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
+* Plantilla(s) que ha usado para la gestión de incidencias
+* Elementos de las incidencias: prioridad, estado, tipo, roles
+
+En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+
+### Gestión del código fuente (1.500 palabras aproximadamente)
+se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
+* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
+* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+
+### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
+* Proceso de integración continua que usa
+* Herramientas que está usando para dar soporte a ese proceso
+* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+
+### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
+Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
+* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
+* Proceso definido para el despliegue
+* Proceso definido para las entregas
+* Política de nombrado e identificación de los entregables
+
+### Ejercicio de propuesta de cambio
+se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+
+### Conclusiones y trabajo futuro
+se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
