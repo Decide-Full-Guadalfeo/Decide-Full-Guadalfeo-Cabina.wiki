@@ -95,6 +95,13 @@ el sistema y así prever desviaciones.
 * Acuerdos tomados:
   *  Acuerdo 2021-07-01: Preparación documentación final: Reunión para organización de la documentación y repartir la parte restante de la misma
 
+## ACTA 2021-08: 
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+  *  Acuerdo 2021-07-01: Revisión final del proyecto
+  *  Acuerdo 2021-07-02: Preparación del video de presentación
+  *  Acuerdo 2021-07-03: Preparación de entrega del documento
+
 
   
 
