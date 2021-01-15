@@ -34,6 +34,10 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 ## ACTA 2020-02
 * Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
 * Acuerdos tomados:
-  * Acuerdo 2019-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-02-NN: redacción del acuerdo
+  * Acuerdo 2019-02-01: Revisión de tareas. El grupo se reunió para analizar la viabilidad de las tareas descritas tras conocer más en profundidad 
+el sistema y así preveer desviaciones.
+## ACTA 2020-03
+* Asistentes:  Álvaro Aguilar Alhama, José Manuel Cobo Guerrero, Carlos Doblado Herrero, Miguel Ponce Melero y Francisco José Quintela Vela
+* Acuerdos tomados:
+  * Acuerdo 2019-02-01: El grupo se reunió para establecer una dinámica de trabajo más especializada, diferenciando entre especialistas en front-end y especialistas en back-end para agilizar la comunicación entre los miembros.
+  
