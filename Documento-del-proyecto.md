@@ -41,7 +41,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama) | HH | 17 | YY | 6 | II | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
 [Cobo Guerrero, José Manuel](https://github.com/CoboJose) | HH | 5 | YY | 7 | II | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
-[Doblado Herrero, Carlos](https://github.com/cardobherUS) | HH | 11 | 237 | 6 | II | CSS + HTML base + Animaciones React + Avisos de votaciones 
+[Doblado Herrero, Carlos](https://github.com/cardobherUS) | HH | 11 | 237 | 6 | II | CSS + HTML base + Animaciones envío votación + Alertas de votaciones + Cambio de Idioma + Documentación.
 [Ponce Melero, Miguel](https://github.com/miguelponce82) | HH | 9 | YY | 7 | II | Descripción breve 
 [Quintela Vela, Francisco José](https://github.com/FranQuintela) | HH | 12 | YY | 6 | II | Descripción breve 
 **TOTAL** | tHH  | 54 | tYY | 32 | tII | Descripción breve 
