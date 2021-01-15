@@ -100,7 +100,7 @@ el sistema y así prever desviaciones.
 * Acuerdos tomados:
   *  Acuerdo 2021-07-01: Revisión final del proyecto
   *  Acuerdo 2021-07-02: Preparación del video de presentación
-  *  Acuerdo 2021-07-03: Preparación de entrega del documento
+  *  Acuerdo 2021-07-03: Preparación de entregable final
 
 
   
