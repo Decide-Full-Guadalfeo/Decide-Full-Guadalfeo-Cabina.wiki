@@ -84,6 +84,29 @@ Este sistema lo componen 8 módulos completamente independientes, pero están co
 
 **Visualización de resultados:** Este último subsistema es el encargado de la visualización de todos los datos recibidos por post-procesado y mostrarlos de una manera clara y limpia.
 
+Una vez hemos explicado los distintos módulos vamos a enumerar y explicar los incrementos aplicados por nuestro módulo, el módulo de **Cabina**.
+
+1. **Implementar una interfaz mejorada con tecnología javascript moderna, React, angular, etc:** Nuestro equipo decidió implementar la tecnología de React, ya que es algo novedoso y uno de nuestros integrantes ha realizado proyectos con dicha tecnología. De esta forma nos sería mucho más sencillo trabajar la parte visual ya que React da oportunidad a multitud de opciones.
+
+2. **Unir el sistema del grupo de voting y auth:** Nos encargamos de implementar todas las cosas necesarias que nos solicitó tanto el módulo cabina como el de auth, para que pudiese existir una conexión correcta entre los distintos módulos comprobando que toda la información se mandase correctamente y todo funcionase perfectamente.
+
+3. **Mandar junto al voto sexo, edad y curso:** Configuramos el proyecto para que, al enviar el voto, se enviase también el sexo, edad y curso de la persona que haya realizado la votación, pero que se mandase de manera cifrada, así que también tuvimos que implementar el cifrado para el envío de dichos datos. 
+
+4. **En primarias 2 preguntas de una opción:** Para el tipo de votación "Votaciones primarias" implementamos un método donde las votaciones solo tienen 2 preguntas con múltiples posibles respuestas pero solo se puede seleccionar 1 respuesta en cada pregunta.
+
+5. **En generales 2 preguntas de una opción mas elección de delegación:** Para el tipo de votación "Votaciones Generales" incluimos lo mismo que en las "Votaciones primarias", pero además añadimos la opción de delegación, donde nos saldrá un listado de representantes y podremos seleccionar hasta un máximo de 10, y creamos una restricción de sexos, siendo como máximo 5 hombres y 5 mujeres.
+
+6. **Diferenciar la vista dependiendo de la votación:** Hemos implementado un método en la que recogemos el tipo de votación y según el tipo que sea mostramos 2 preguntas únicamente o 2 preguntas más el listado de elección de delegación.
+ 
+7. **Listar votaciones:** Añadimos una vista, donde un usuario puede ver el listado de las votaciones que tiene asociadas, pudiendo acceder fácilmente a la que desee.
+
+8. **Animaciones:** Hemos implementados distintas animaciones, como el volteo de la carta al seleccionar una respuesta, para indicar que está seleccionada, y volver al voltearla si queremos deseleccionarla. También hemos aplicado una especie de carta que viaja a través de la pantalla una vez realizas la votación correctamente. Y por último hemos implementado mensajes que aparecen en medio de la pantalla tanto si se ha realizado correctamente la votación como si no.
+
+9. **Guía de Usuario:** Hemos desarrollado un botón, donde al pulsarlo aparece una información de que pasos debes seguir para realizar la votación correctamente y que de esta forma no tengas ningún error o si no entiendes algo puedas realizar la votación correctamente.
+
+10. **Traducción de la página:** Hemos implementado un botón donde, al pulsarlo, cambia todo el contenido de la página web a Inglés, menos el título de la votación y los nombres de los alumnos que se puedan seleccionar. Y de la misma forma, si la página web se encuentra en Inglés, al pulsar el botón cambaría a Español.
+
+
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Para la realización del proyecto debemos diferenciar entre los distintos aspectos propuestos y el desarrollo de las mismas.
 
