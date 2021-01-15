@@ -66,7 +66,7 @@ La integración de nuestro subsistema con el resto ha se ha realizado en un repo
 ### Descripción del sistema (1.500 palabras aproximadamente)
 El proyecto realizado, "Decide-Full-Guadalfeo", consiste en un sistema de votaciones orientado al mundo escolar, pero sobre todo universitario. Sirve para facilitar la elección de los delegados dentro de los centros de enseñanza, los delegados de cada curso escolar y titulación y los candidatos a la delegación de alumnos. Dentro de este sistema podemos distinguir entre dos tipos de votaciones: votaciones primarias y votaciones generales. Es un sistema donde el voto es secreto y seguro, ya que cada voto es encriptado. Es un sistema desarrollado en subsistemas llamados módulos. 
 
-Este sistema lo componen 8 módulos completamente independientes, pero están conectados entre sí mediante el uso de APIs. Para este proyecto hemos implementado mejoras en 4 de ellos. A continuación vamos a explicar el funcionamiento de cada módulo, adquirido a partir de [este enlace](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md).
+Este sistema lo componen 8 módulos completamente independientes, pero están conectados entre sí mediante el uso de APIs. Para este proyecto hemos implementado mejoras en 4 de ellos, los cuales han sido "Autenticación", "Votaciones", "Cabina de Votación" y "Visualización de Votaciones". A continuación vamos a explicar el funcionamiento de cada módulo, adquirido a partir de [este enlace](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md).
 
 **Autenticación:** Este subsistema es el encargado de la identificación por parte de los usuarios para poder acceder a las distintas votaciones que tiene asociadas dicho usuario. También, si fuese necesario, se encargará del registro de los usuarios.
 
@@ -104,9 +104,13 @@ Una vez hemos explicado los distintos módulos vamos a enumerar y explicar los i
 
 9. **Guía de Usuario:** Hemos desarrollado un botón, donde al pulsarlo aparece una información de que pasos debes seguir para realizar la votación correctamente y que de esta forma no tengas ningún error o si no entiendes algo puedas realizar la votación correctamente.
 
-10. **Traducción de la página:** Hemos implementado un botón donde, al pulsarlo, cambia todo el contenido de la página web a Inglés, menos el título de la votación y los nombres de los alumnos que se puedan seleccionar. Y de la misma forma, si la página web se encuentra en Inglés, al pulsar el botón cambaría a Español.
+10. **Traducción de la página:** Hemos implementado un botón donde, al pulsarlo, cambia todo el contenido de la página web a Inglés, menos el título de la votación y los nombres de los alumnos que se puedan seleccionar. Y de la misma forma, si la página web se encuentra en Inglés, al pulsar el botón cambirá a Español.
 
+Nuestro subsistema ha estado muy influenciado por "Decide-Full-Guadalfeo-Autenticación", debido a que necesitábamos un login para poder acceder a las votaciones, por lo tanto trabajamos mucho con ellos al principio porque hasta no tener un login, no podíamos empezar a probar bien nuestra implementación.
 
+Por otro lado hemos tenido mucho contacto con "Decide-Full-Guadalfeo-Votaciones", ya que ellos eran los que nos decían cómo debíamos almacenar la información para que ellos pudiesen enviarla y, pidiéndonos así que enviásemos datos como el sexo, edad y curso, nombrada anteriormente, todo esto encriptado, ya que esa era la información que ellos tenían que enviar desde la votación y era la que nosotros debíamos recoger, por lo tanto nos vimos obligados a adaptarnos bastante a las peticiones que ellos nos hacían.
+
+ 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Para la realización del proyecto debemos diferenciar entre los distintos aspectos propuestos y el desarrollo de las mismas.
 
