@@ -2,7 +2,7 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 
 # Decide-Full-Guadalfeo-Cabina
 
-* grupo 1 
+* Grupo 1 
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3/M4
