@@ -252,23 +252,74 @@ Para la gestión de las tareas se utiliza un modelo de tablero Kanban a través 
 PLACEHOLDER EJEMPLOS DE TAREA 
 
 
-### Gestión del código fuente (1.500 palabras aproximadamente)
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+### Gestión del código fuente 
+# **Organización Decide-Full-Guadalfeo**
+Una clara organización del código fuente es vital para el desarrollo del proyecto, ya que somos parte de un grupo bastante amplio, compuesto de un total de 22 personas, por lo que es necesario una herramienta de compartición de código, en la que todos los integrantes de cada grupo de trabajo sean capaces de, al menos, poder estar al día de las operaciones realizadas por los demás grupos. Por ello, entre todos los grupos hemos acordado usar Git, una de las herramientas más populares de compartición de código, para la gestión del código fuente.
 
-### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+Repositorio central 
+Usaremos una estructura con un repositorio central para todos los grupos, en el que solo se añaden los cambios completamente funcionales que tienen los grupos al final de cada iteración, en una reunión conjunta en la que debería haber integrantes de todos los grupos de trabajo.
+En esta reunión cada uno de los subgrupos añade su versión más funcional y a priori sin errores a una rama nueva, y desde ahí mergearán por turnos en la rama principal del repositorio
+ A parte de eso los únicos cambios que se deben realizar son los denominados hotfixes, arreglos de errores en el código que se han detectado al integrar los elementos; y los  cambios menores en el código, para los que el repositorio tiene una rama reservada para cada grupo de trabajo, aunque se recomienda evitar estos cambios por seguridad del repositorio.
+A partir de este repositorio central llamado Decide-full-guadalfeo-general se crea un repositorio correspondiente a cada uno de los subgrupos(Autentificación, Cabina, visualización y votación) donde se realizará todo el grueso de las modificaciones
 
-### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+Nuestro repositorio, Decide-Full-Guadalfeo-Cabina
+Centrándonos en nuestro repositorio, hemos seguido la metodología de trabajo GitFlow, 
+ y  una estructura basada en tareas, correspondientes a cada una de las funcionalidades, a la hora de dividirnos todo lo que tengamos que hacer. Lo que vamos a hacer es que cada vez que se crea una nueva tarea, se crea una rama para esta, y es exclusiva para la funcionalidad a implementar. Al acabarla, se integrará en develop.
+
+Ramas importantes
+En estas ramas está el código funcional del repositorio, y no es conveniente escribir sobre ellas directamente, si no estrictamente necesario:
+-Develop: todas las ramas anteriormente mencionadas se van introduciendo en esta rama, ya que es la que contiene todas las features terminadas hasta el momento.
+-Main: Esta rama se usará cuando sea necesario guardar el código funcional, hacer una release o alguna reunión sobre el código. En esta se guardará una copia de todo el código que consideremos que funciona perfectamente.
+-Develop-Tests: en esta rama introduciremos todos los tests que vayamos añadiendo, tanto pruebas de modelo como pruebas de vista realizadas con selenium como pruebas de carga, y se añadirá a main cuando se crea conveniente.
+
+
+
+
+
+Funcionalidades y branches
+Como hemos dicho, cada tarea está asociada a una rama, donde se trabajará de forma aislada y segura del resto del proyecto.Para ello, vamos a utilizar el sistema de branching de Git, en el que cada una de las tareas tendrá una rama de nombre “TaskXX_tarea” donde xx y nombreTarea están formados por el número y el título que tiene dicha tarea en las issues.
+
+Para crear una rama es necesario saber de antemano qué tareas vas a realizar en esta, y es conveniente que esa tarea esté registrada en las issues, aunque no hay problema en crear ramas para solución de errores o cambios de última hora que no aparezcan en los issues.
+
+ Un ejemplo de una rama es task15_css_fix, que se puede ver en el siguiente enlace:
+
+https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/tree/task10_sendVotingAnimation
+
+Como se puede ver en esta rama completada, refiere a la issue “Crear animación voto enviado correctamente votación primaria” Correspondiente a la issue número 8, y se puede ver en este enlace:
+
+https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/issues/8
+
+Al finalizar cada tarea,se creará una pull request en su rama en develop, en la que se hará un merge en esta rama. Recuerde que hay que tener mucho cuidado al hacer merge por si existen conflictos con cambios realizados por otros participantes del proyecto. Si alguien tiene dudas al hacer merge que no dude en pedir ayuda a los demás participantes para solucionar estos conflictos.
+
+Un ejemplo de pull request realizada y mergeada sería el siguiente:
+https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/pull/63
+
+ Finalmente se comprobará que funciona sin problemas en conjunto con el resto del código existente en develop
+
+
+
+
+Commits
+Nuestra prioridad es mantener siempre el código lo más actualizado posible, y por esta razón creemos necesario hacer continuamente commits del código, y hemos decidido que hay que hacer al menos uno al final de cada día de trabajo.
+Además, se pueden realizar commits en cualquier momento si el desarrollador piensa que ha terminado alguna tarea o simplemente quiere mostrar sus avances. 
+
+Por otro lado, a la hora de hacer el texto de los commits las únicas restricciones que ponemos son buscar la mayor brevedad del texto y que el texto tenga que ver con los cambios realizados. Un par de ejemplos de commits bien realizados son:
+https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/commit/fb804c8754bebf8af37b32de1d8d6710875efab7
+
+https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/commit/b8f22addc8ebfbb6629d87d45878f5e4d5e234c5
+
+En el primer enlace hay un un commit con un texto muy breve que explica que ha terminado la funcionalidad.
+
+El segundo es un commit en el que se realiza un avance en el css del código.
+
+Lo más conveniente es que el texto esté compuesto por un par de palabras que describan el cambio realizado. En principio no hay restricciones de lenguaje, aunque es preferible que sea en español o inglés para mejor comprensión, además de evitar las palabras malsonantes.
+
+¿Qué hacer si surgen errores o problemas en develop o main?
+
+Además de lo explicado en la gestión de incidencias, se presentan dos posibilidades: una de ellas es solucionar el error creando una nueva rama desde main(la más recomendable) y otra es revertir el merge, aunque esta segunda opción puede dar lugar a dificultades de acceso al código de la rama anteriormente creada. Por esta razón vemos conveniente no eliminar las ramas hasta que no se esté completamente seguro de que dicha rama no será usada en el futuro. Nunca hay que olvidar que si es necesario se puede convocar una reunión urgente para solucionar este tipo de problemas. Lo más importante es que el código fuente esté lo más actualizado posible y sin errores, sobre todo en las ramas main y develop
+
+
+
 
 ### Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
