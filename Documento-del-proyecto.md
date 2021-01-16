@@ -252,7 +252,7 @@ Para la gestión de las tareas se utiliza un modelo de tablero Kanban a través 
 PLACEHOLDER EJEMPLOS DE TAREA 
 
 
-### Gestión del código fuente 
+### Gestión del código fuente (1500 palabras)
 **Organización Decide-Full-Guadalfeo:**
 Una clara organización del código fuente es vital para el desarrollo del proyecto, ya que somos parte de un grupo bastante amplio, compuesto de un total de 22 personas, por lo que es necesario una herramienta de compartición de código, en la que todos los integrantes de cada grupo de trabajo sean capaces de, al menos, poder estar al día de las operaciones realizadas por los demás grupos. Por ello, entre todos los grupos hemos acordado usar Git, una de las herramientas más populares de compartición de código, para la gestión del código fuente.
 
@@ -285,6 +285,22 @@ Un ejemplo de pull request realizada y mergeada sería el siguiente:
 https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/pull/63
 Finalmente se comprobará que funciona sin problemas en conjunto con el resto del código existente en develop
 
+# Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+
+Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+
+* Proceso de integración continua que usa
+* Herramientas que está usando para dar soporte a ese proceso
+* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
+
+# Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
+
+Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+
+* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
+* Proceso definido para el despliegue
+* Proceso definido para las entregas
+* Política de nombrado e identificación de los entregables
 
 
 
