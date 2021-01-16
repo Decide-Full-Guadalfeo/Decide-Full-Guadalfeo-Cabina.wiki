@@ -287,11 +287,48 @@ Finalmente se comprobará que funciona sin problemas en conjunto con el resto de
 
 # Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+La gestión de la construcción e integración continua es fundamental para que el desarrollo de código sea lo más **eficiente** posible, permitiendo que el desarrollador se centre en producir y obtener resultados, relegando la construcción, integración y despliegue del código en un proceso automatizado, ahorrándole gran cantidad de tiempo cada vez que genera un incremento.
+A su vez, también es responsable de que la probabilidad de que pasen desapercibidos **errores** no detectados en fases tempranas del desarrollo que provoquen grandes retrasos y problemas más adelante sea la mínima posible. Esto es aún más importante, si cabe, en equipos grandes de desarrollo, donde la integración de los componentes que forman el programa es compleja. Es por ello que surge la necesidad de automatizar en lo máximo posible este apartado.
+Se decidió que cada grupo que compone Decide-Full-Guadalfeo llevará su propia gestión de integración, ya que de esta manera el proceso de aprendizaje es más cercano a cada miembro. No obstante, el proyecto debe funcionar como un todo, por lo que en todo momento si se ha introducido un cambio o dependencia que afecte al conjunto del proyecto, este es notificado e integrado. La integración del código fuente se realizó como se describe en su apartado correspondiente.
 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
+A la hora de definir que es la construcción de un software, nos encontramos los siguientes procesos:
+1. **Gestión de dependencias:** La tarea de coordinar y proporcionar las librerías o paquetes que el código usará. Es muy importante que todos los desarrolladores utilicen las mismas versiones para evitar posibles conflictos. En nuestro proyecto, se utilizó un entorno virtual de Python, [venv](https://docs.python.org/3/tutorial/venv.html), para aislar las dependencias del proyecto del resto de librerías que cada uno tuviese en su equipo. A su vez, existe un fichero *‘requeriments.txt’* donde se indican todas las librerías necesarias (y sus versiones si fuese preciso) que necesita el proyecto. Estas se instalarán mediante el gestor de paquetes de Python **pip**. También se han proporcionado diversos archivos en la carpeta **“docker”**, que permiten ejecutar la aplicación desde una imagen independiente al sistema operativo host, con el comando *‘docker-compose up’* desde dicha carpeta. De esta forma, si algún desarrollador lo desea, puede ejecutar el proyecto de manera totalmente independiente a su configuración local.
+2. **Empaquetado:** Es el proceso de compilar el código junto a todas sus dependencias, es decir, transformarlo en lenguaje maquina para que el procesador pueda ejecutarlo. El proyecto esta basado en Django, un Framework web basado en Python. Este lenguaje, al ser [interpretado](https://es.wikipedia.org/wiki/Int%C3%A9rprete_(inform%C3%A1tica)#:~:text=Muchos%20lenguajes%20se%20han%20implementado,libremente%20c%C3%B3digo%20interpretado%20y%20compilado.), no necesita de compilación, y todas las dependencias se incluyen a través de los imports de manera automática, por lo que no será necesario de un esfuerzo por nuestra parte o del proceso para llevar a cabo esta parte. No obstante, podríamos incluir en este proceso de la configuración de otras dependencias como la base de datos. Para ello, en local se utilizará el archivo *‘local_settings’*, que se encargará de establecer esta configuración, mientras que en otros entornos se explicará más adelante.
+3. **Versionado:** El versionado es útil, como se dijo anteriormente, para que no surjan conflictos entre programas dependientes. El versionado de nuestro proyecto viene definido en el apartado de gestión del código fuente.
+
+La **integración** es el proceso de unificar código desarrollado de manera independiente para que funcione como uno solo. La manera más simple de hacerlo es que cada parte se desarrolle de manera autónoma, y cuando estén terminadas, integrarlas de forma manual. Normalmente, este proceso (Integración por fases) dará lugar a una gran cantidad de errores de integración que serían fáciles de identificar y resolver en periodos tempranos de la vida del proyecto, pero de una gran dificultad al final de esta.
+Es por esto, y los motivos enunciados al principio de este apartado, por lo que cada vez más la **Integración continua** está más extendida y recomendada. Se basa en que la integración se ha de realizar desde el principio, y con los siguientes preceptos:
+1. Un solo repositorio del código, de esta manera todo es accesible, y los cambios de cada parte se afectan unos a otros.
+2. Debe ser automático, para que siempre se produzca y no quite tiempo de desarrollo.
+3. Se deben desarrollar pruebas que se ejecuten en cada build, para comprobar que todo el sistema sigue funcionando con los cambios introducidos.
+4. El entorno de pruebas debe ser lo más parecido posible al entorno de despliegue real, para que estas sean lo más fieles posibles y no se encuentren problemas inesperados.
+5. Establecer la automatización del despliegue cuando sea necesario.
+
+En resumen, cuando un desarrollador haya realizado un incremento funcional, hará un commit al repositorio central. Después, el servidor de integración continua será consciente de este commit, y realizará lo que se conoce como un **“build”** con este nuevo código. Esta build dependerá de las instrucciones que reciba, pero normalmente será:
+1. Preparar el entorno para ejecutar el proyecto
+2. Realizar la instalación y compilación (si fuese necesario) de todo el código y sus dependencias.
+3. Ejecutar las pruebas.
+4. Desplegar el proyecto si así estuviese indicado.
+
+Todo el proceso de integración continua se puede visualizar de manera resumida en la Figura X.
+
+![Integración Continua](https://xurxodev.com/content/images/2016/02/Continuous-Integration.png)
+*Figura X*
+
+En nuestro equipo se utilizaron las siguientes técnicas y herramientas:
+1. El **repositorio central de código** está presente en **GitHub**, donde los desarrolladores realizarán los commits y obtendrán el código fuente y otros artefactos, como el servidor de integración continua. En este repositorio no se incluirán aquellos archivos que solo se usen para la configuración del entorno local, ya que depende de cada desarrollador y podría generar conflictos. Para ello se utiliza el archivo *“.gitignore”*, donde se establece que debe ser ignorado por git, como por ejemplo el ya mencionado *‘local_settings.py’*.
+2. **El servidor de integración continua** será proporcionado por **Travis CI**, que estará vinculado con el repositorio de GitHub, y en el momento que detecte un cambio ejecutará una build de manera automática. Esta build dependerá de los archivos *“travis_local_settings”* y *‘travis.yml’*, que contendrá las instrucciones que debe seguir. Entre ellas, por ejemplo, la configuración del entorno, la instalación de las dependencias necesarias, la ejecución de pruebas, etc., como se puede ver en la imagen X. Si todo el **proceso** es correcto, la **build** será **exitosa**, pero si falla alguna prueba o no se ha podido realizar algún comando, la build habrá **fallado**. Todo esto será notificado al desarrollador a través de correo electrónico, y también podrá consultarse en el commit correspondiente en GitHub. Cabe mencionar que durante parte del desarrollo no se utilizó Travis ya que se agotaron los créditos gratuitos del proyecto, por lo que tuvimos que migrar a Travis .org, la versión gratuita.
+3. De manera adicional, al ejecutar las pruebas se generará un archivo con la cobertura de estas, y entre otra información será enviado a un servidor de **Codacy**, que analizará la cobertura y calidad del código de manera automática.
+4. Por último, si esta build pertenece a la Branch **“deploy”**, se desplegará en **Heroku** la aplicación. Para ello, Travis realizará un comando que ejecutará en Heroku el proceso de despliegue. En este Heroku trae el código de GitHub de la rama correspondiente, y desplegará según las instrucciones disponibles en *“Procfile”*, *“runtime.txt”*, y el apartado correspondiente a Heroku en *"settings.py"*. Por ejemplo, en Procfile indicamos que debe cargar la base de datos con datos de prueba proporcionados, de esta manera podrá ser probada inmediatamente. Este proceso solo ocurrirá si la build es exitosa, por lo que no se desplegará en caso de que las pruebas no sean superadas.
+
+Cabe mencionar que el archivo *“settings.py”* que establece la configuración base del proyecto, pero que algunas de sus propiedades serán sobrescritas por *“local_settings.py”* o *“travis_local_settings.py”*, según corresponda.
+
+De esta manera, nos aseguramos de que la calidad e integridad del código sea satisfactoria, y nos permite definir los siguientes **indicadores** para decidir si mergear una rama con el resto del código:
+1. Si la build es satisfactoria, por lo que han pasado exitosamente todas las pruebas definidas.
+2. La cantidad de pruebas que se hayan introducido, así como las horas de trabajo realizadas respecto a lo estimado.
+3. El coverage obtenido por Codacy. Si este baja, son necesarias realizar más pruebas del nuevo código introducido. Se ha tenido en cuenta que este es bajo inicialmente ya que analiza todo el código, no solo nuestro subsistema.
+4. La complejidad obtenida por Codacy. Si esta aumenta, se estudiará si es necesario tal grado de complejidad para el requisito implementado.
+5. La cantidad de problemas detectados por Codacy. Se analizarán los nuevos problemas que surjan y su grado de peligrosidad con respecto al proyecto.
 
 # Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 
