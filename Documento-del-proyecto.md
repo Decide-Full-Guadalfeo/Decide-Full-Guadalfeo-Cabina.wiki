@@ -256,7 +256,7 @@ PLACEHOLDER EJEMPLOS DE TAREA
 **Organización Decide-Full-Guadalfeo:**
 Una clara organización del código fuente es vital para el desarrollo del proyecto, ya que somos parte de un grupo bastante amplio, compuesto de un total de 22 personas, por lo que es necesario una herramienta de compartición de código, en la que todos los integrantes de cada grupo de trabajo sean capaces de, al menos, poder estar al día de las operaciones realizadas por los demás grupos. Por ello, entre todos los grupos hemos acordado usar Git, una de las herramientas más populares de compartición de código, para la gestión del código fuente.
 
-**Repositorio central **
+**Repositorio central**
 Usaremos una estructura con un repositorio central para todos los grupos, en el que solo se añaden los cambios completamente funcionales que tienen los grupos al final de cada iteración, en una reunión conjunta en la que debería haber integrantes de todos los grupos de trabajo.
 En esta reunión cada uno de los subgrupos añade su versión más funcional y a priori sin errores a una rama nueva, y desde ahí mergearán por turnos en la rama principal del repositorio
  A parte de eso los únicos cambios que se deben realizar son los denominados hotfixes, arreglos de errores en el código que se han detectado al integrar los elementos; y los  cambios menores en el código, para los que el repositorio tiene una rama reservada para cada grupo de trabajo, aunque se recomienda evitar estos cambios por seguridad del repositorio.
