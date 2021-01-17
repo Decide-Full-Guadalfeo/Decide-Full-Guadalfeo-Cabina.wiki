@@ -39,8 +39,8 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama) | 52 | 17 | 285 | 6 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
-[Cobo Guerrero, José Manuel](https://github.com/CoboJose) | HH | 5 | YY | 7 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
+[Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama) | 52 | 17 | 314 | 6 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
+[Cobo Guerrero, José Manuel](https://github.com/CoboJose) | HH | 5 | 354 | 7 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
 [Doblado Herrero, Carlos](https://github.com/cardobherUS) | HH | 11 | 237 | 6 | 7,7 | CSS + HTML base + Animaciones envío votación + Alertas de votaciones + Cambio de Idioma + Documentación.
 [Ponce Melero, Miguel](https://github.com/miguelponce82) | HH | 9 | YY | 7 | 3,2 | Descripción breve 
 [Quintela Vela, Francisco José](https://github.com/FranQuintela) | HH | 12 | YY | 6 | 12,7 | Descripción breve 
