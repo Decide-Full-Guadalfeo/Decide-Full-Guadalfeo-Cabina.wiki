@@ -1,5 +1,10 @@
-## Resumen ejecutivo (800 palabras aproximadamente)
--completar-
+## Resumen ejecutivo
+
+La finalidad de este proyecto es la mejora y/o ampliación funcional del sistema Decide y la integración continua a lo largo de la construcción del proyecto, el cual es un sistema con fines educativos para realización de votaciones online. El proyecto en concreto intenta acercar al alumno la experiencia de cómo será su futuro cercano trabajando con proyectos cuando se encuentren en su puesto de trabajo, además de enseñar a los alumnos cómo realizar una buena gestión de incidencias y de código fuente.
+
+En concreto nosotros hemos desarrollado uno de los subsistemas que forma el sistema Decide, de los cuales se habla más adelante en la sección Descripción del Sistema, en nuestro caso ese subsistema es Cabina. Las implementaciones que hemos integrado en dicho subsistema quedarán expuestas y explicadas en este mismo documento posteriormente.
+
+Otro punto que destacar son las tecnologías que hemos utilizado para desarrollar el proyecto, de estas se habla mas en profundidad en la sección Entorno de desarrollo, pero se ha utilizado las tecnologías con las que originariamente fue creado Decide. A parte hemos utilizado las herramientas de Travis, Codacy y Heroku.
 
 ### Indicadores del proyecto
 
@@ -450,4 +455,8 @@ En "App.js"definimos los valores en ambos idiomas y en "Voting.js" los recogemos
 * Por último, se mueve la tarjeta de Trello a la columna "Done".
 
 ### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Como conclusión, la integración con otros grupos ha sido más compleja de lo esperado por lo que nos ha restado tiempo para implementar nuevas funcionalidades y añadir estilo a nuestro subsistema. Por otro lado, deberíamos haber gestionado mejor la integración continua ya que nos hemos dado cuenta de lo útil que esta es, pero solo al final del proyecto, por lo que, para futuros proyectos, nos gustaría implementarlo desde un principio. Por otro lado deberíamos haber utilizado nomenclaturas y estrategias de mergeos parecidas a la de la tecnología GitFlow. Como futuras mejoras proponemos:
+1. Mejorar el diseño web con la implementación de plantillas.
+2. Instalar React en vez de utilizarlo a través de CDN para tener el pleno uso de las funcionalidades de React. 
+3. Mejorar responsive para la adaptación de smartphones y tablets.
+4. Filtrar las votaciones en el listado por grado de importancia.
