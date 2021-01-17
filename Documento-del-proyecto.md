@@ -354,15 +354,61 @@ De esta manera, nos aseguramos de que la calidad e integridad del código sea sa
 4. La complejidad obtenida por Codacy. Si esta aumenta, se estudiará si es necesario tal grado de complejidad para el requisito implementado.
 5. La cantidad de problemas detectados por Codacy. Se analizarán los nuevos problemas que surjan y su grado de peligrosidad con respecto al proyecto.
 
-# Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
+# Gestión de liberaciones, despliegue y entregas 
+ 
 
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+Llega un momento en el que hay que mostrar los avances realizados a lo largo de todo el sprint, además de desplegar el proyecto para que el público pueda acceder a este. Para ello definimos estos procesos que se realizarán al final del sprint: 
 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+ 
 
+### Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto 
+
+Para esta tarea, utilizaremos el método recomendado por GitFlow que consiste en crear una rama llamada “release” con la versión completa de main y desde esa rama publicar los cambios realizados. Dicha rama está en este enlace (https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/tree/release) 
+
+Para crear las releases se seguirá la siguiente nomenclatura: release-XX.XX donde XX.XX es el número de la release realizada y el hotfix de esta, por ejemplo, release-01.03 
+
+En la descripción es necesario decir qué avances se han realizado en el proyecto desde la última release, además de la licencia empleada para la creación del proyecto. Es conveniente que todos los integrantes del grupo participen en la creación de la release para que puedan dar la información de los avances que ha hecho cada miembro. 
+
+En cuanto a la elección de la licencia software, nos hemos decantado por la licencia GNU Affero General Public License 3.0 (AGPL-3.0). La justificación de nuestra elección es que buscábamos una licencia poco restrictiva, como pueden ser las GPL o copyleft, ya que, al ser un proyecto académico y tenemos poca experiencia, queremos acceder a la mayor información del código fuente posible, sin tener esas restricciones que podrían darnos problemas. Además, no tenemos la necesidad de usar las licencias BSD para proteger nuestro propio código. 
+
+En cuanto a la elección de la licencia AGPL-3.0 en particular, el proyecto base "Decide" que utilizamos como base ya disponía de esta, así que decidimos continuar con la misma. 
+
+Esta licencia busca proteger a las personas que creen un servicio en la red y publiquen su código, de manera que si otra persona publica un servicio basado en ese código esté obligada a publicar también sus fuentes, y no se pueda aprovechar sobre el servicio inicial; si se realiza una mejora, se tiene que compartir con la comunidad. 
+
+Proceso definido para el despliegue 
+
+Cuando está realizado el release, procederemos a hacer el despliegue del proyecto. Para esta tarea, usaremos heroku para desplegar el contenido que tengamos en la release del proyecto. Esto se realizará desde travis, donde al final de la realización de los tests se añada este código en el build config: 
+
+`"deploy": [ { "provider": "heroku", "strategy": "git", "app": "decide-full-guadalfeo-cabina", "api_key": "$HEROKU_AUTH_TOKEN", "run": [ "cd decide && python ./manage.py flush && python ./manage.py loaddata db_heroku.json" ], "on": { "branch": [ "deploy" ] } } ] `
+
+También,usaremos Codacy para comprobar el coverage del proyecto y finalmente se lanza en el travis para el lanzamiento del fichero de pruebas y el despliegue del proyecto en heroku. 
+
+Además, vamos a usar Docker para el despliegue del proyecto. Usando docker-compose up crearemos los contenedores y lanzaremos la aplicación. 
+
+
+Proceso definido para las entregas 
+
+Finalmente, el proyecto se debe entregar para su posterior revisión y corrección, por lo que se debe seguir este proceso para que la entrega quede lo más clara y precisa posible.  
+
+En primer lugar, hay que revisar que el proyecto tiene las incorporaciones de todos los grupos, lo que conlleva la necesidad de hacer una reunión de organización en la que se comprueba que todos los elementos de los distintos grupos funcionen correctamente y en concordancia con los demás elementos. Para ello, se usa el repositorio general, en el que se añaden todos los elementos de los demás repositorios.  
+
+Una vez este toda esa parte completada, se podría decir que el código fuente está listo para la entrega, siempre y cuando no hubiera errores en la fase anterior. Cada grupo sube el contenido del repositorio general y realiza el release, como se explicó anteriormente.  
+
+Con el código fuente ya enviado, se comprobará que los aspectos de despliegue, mostrado anteriormente también, se revisaran y, si funcionan correctamente se incluirán en la documentación del proyecto. Luego, el diario del equipo, la documentación y la wiki del proyecto se revisarán para comprobar que no ha ocurrido ninguna dificultad en la creación de los mismos, y que todo lo que está escrito en esta se ha cumplido. 
+
+ Posteriormente se realizará el video de presentación del proyecto, donde explicaremos tanto el código fuente como el resto del proyecto realizado para que los correctores tengan una guía rápida de cómo funciona.  
+
+Finalmente se realizará en la entrega de los documentos, que como el profesorado indica en la wiki de la asignatura se realizará en la enseñanza virtual antes del 18 de enero de 2021 a las 10:00 horas, si este entregable no se envía antes de esa fecha y hora prevista, se considerará como no enviado. 
+
+Política de nombrado e identificación de los entregables 
+
+ El contenido del entregable está dividido en 3 partes, cada una nombrada de la manera aquí indicada para que no haya confusión por parte de los correctores: 
+
+* Presentación del proyecto: La grabación del vídeo de unos 10 minutos en el que se explica cómo funciona el proyecto y se hace una guía de uso de la página web. El nombre será:(XXXXXX) 
+
+* Código fuente: Todo el código creado para el entregable, enviado en formato .zip y de nombre (XXXX.zip) 
+
+* la documentación: escrita como readme.txt, que da información sobre lo escrito y un enlace a la wiki del código en github, que contendrá el acta de constitución con los objetivos, bases, riesgos y resolución de conflictos; diario del equipo, con la información a cerca de todas las actas de reunión que ha tenido el equipo; el modelo de portada, con los enlaces importantes y miembros del equipo; y documento del proyecto con toda la información acerca del mismo  
 ##  Ejercicio de propuesta de cambio
 En este apartado se simulará el proceso seguido para la implementación de un incremento o solicitud de cambio. Concretamente planteamos una solicitud que consiste en actualizar la información mostrada en las tarjetas de los candidatos en cabina votaciones.\
 El cambio consistiría en mostrar el género del candidato y se necesitaría coger el dato del género del candidato (backend), mostrarlo en la tarjeta (html y react para la traducción) con un color distinto (css).
