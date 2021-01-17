@@ -369,14 +369,14 @@ El cambio consistiría en mostrar el género del candidato y se necesitaría cog
 
 Podemos identificar tres fases en la implementación de un incremento:
 ### Preparación
-Para empezar registraremos la solicitud de cambio en Trello. Utilizaremos una plantilla similar a las del resto de incrementos pero con la etiqueta correspondiente a Peticiones.\ 
+* Para empezar registraremos la solicitud de cambio en Trello. Utilizaremos una plantilla similar a las del resto de incrementos pero con la etiqueta correspondiente a Peticiones.\ 
 PLACEHOLDER SOLICITUD CAMBIO TRELLO
-Será creada en la columna "To Do".\
+* Será creada en la columna "To Do".\
 TRELLO COLUMNAS\
-A continuación crearemos una nueva branch desde develop con el nombre taskXX_nombre_tarea. En este caso sería algo como task13_actualizar_tarjetas_genero.\
+* A continuación crearemos una nueva branch desde develop con el nombre taskXX_nombre_tarea. En este caso sería algo como task13_actualizar_tarjetas_genero.\
 PLACEHOLDER GITHUB_CREATE_BRANCH\
-Clonamos el repositorio a nuestro dispositivo con:`git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina.git` \
-Abrimos la carpeta creada con Visual Studio Code y cambiamos la branch actual a la branch que acabamos de crear. \
+* Clonamos el repositorio a nuestro dispositivo con:`git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina.git` \
+* Abrimos la carpeta creada con Visual Studio Code y cambiamos la branch actual a la branch que acabamos de crear. \
 PLACEHOLDER VSCODE CHANGE BRANCH
 
 Ya estaría todo listo para empezar a trabajar en la implementación del incremento.
