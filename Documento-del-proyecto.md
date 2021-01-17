@@ -264,7 +264,7 @@ Para la gestión de las tareas se utiliza un modelo de tablero Kanban a través 
 
 ![image](https://user-images.githubusercontent.com/56033933/104839760-8c42ff00-58c3-11eb-9bda-462c61107caf.png)
 
-### Gestión del código fuente (1500 palabras)
+# Gestión del código fuente (1500 palabras)
 **Organización Decide-Full-Guadalfeo:**
 Una clara organización del código fuente es vital para el desarrollo del proyecto, ya que somos parte de un grupo bastante amplio, compuesto de un total de 22 personas, por lo que es necesario una herramienta de compartición de código, en la que todos los integrantes de cada grupo de trabajo sean capaces de, al menos, poder estar al día de las operaciones realizadas por los demás grupos. Por ello, entre todos los grupos hemos acordado usar Git, una de las herramientas más populares de compartición de código, para la gestión del código fuente.
 
