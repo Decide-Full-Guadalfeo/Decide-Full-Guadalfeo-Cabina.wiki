@@ -90,7 +90,7 @@ Una vez hemos explicado los distintos módulos vamos a enumerar y explicar los i
 
 2. **Crear preguntas de las votaciones primarias:** Para el tipo de votación "Votaciones primarias" implementamos un método donde las votaciones solo tienen 2 preguntas con múltiples posibles respuestas pero solo se puede seleccionar 1 respuesta en cada pregunta.
 
-3. **Crear preguntas votaciones generales** Para el tipo de votación "Votaciones Generales" incluimos lo mismo que en las "Votaciones primarias", pero además añadimos la opción de delegación, donde nos saldrá un listado de representantes y podremos seleccionar hasta un máximo de 10, y creamos una restricción de sexos, siendo como máximo 5 hombres y 5 mujeres.
+3. **Crear preguntas de las votaciones generales** Para el tipo de votación "Votaciones Generales" incluimos lo mismo que en las "Votaciones primarias", pero además añadimos la opción de delegación, donde nos saldrá un listado de representantes y podremos seleccionar hasta un máximo de 10, y creamos una restricción de sexos, siendo como máximo 5 hombres y 5 mujeres.
 
 4. **Diferenciar la vista dependiendo de la votación:** Hemos implementado un método en la que recogemos el tipo de votación y según el tipo que sea mostramos 2 preguntas únicamente o 2 preguntas más el listado de elección de delegación.
  
