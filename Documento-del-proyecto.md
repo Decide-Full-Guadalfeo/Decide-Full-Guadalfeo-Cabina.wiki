@@ -48,7 +48,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+  * LoC (líneas de código): Se ha seguido la siguiente estrategia. Una vez acabo el proyecto se han contado las líneas nuevas que no existían antes en el pproyecto que cada integrante ha escrito. A su vez, si una gran parte del código tuvo que ser borrado por diferentes razones, nos fuimos a una rama anterior a esta y contamos las líneas escritas.
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
