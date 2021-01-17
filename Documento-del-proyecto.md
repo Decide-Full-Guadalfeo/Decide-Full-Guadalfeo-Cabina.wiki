@@ -416,14 +416,18 @@ El cambio consistiría en mostrar el género del candidato y se necesitaría cog
 Podemos identificar tres fases en la implementación de un incremento:
 ### Preparación
 * Para empezar registraremos la solicitud de cambio en Trello. Utilizaremos una plantilla similar a las del resto de incrementos pero con la etiqueta correspondiente a Peticiones.\ 
-PLACEHOLDER SOLICITUD CAMBIO TRELLO
+
+![image](https://user-images.githubusercontent.com/56033933/104856163-41e86f00-5911-11eb-9cbd-a4350bec0004.png)
+
 * Será creada en la columna "To Do".\
 TRELLO COLUMNAS\
 * A continuación crearemos una nueva branch desde develop con el nombre taskXX_nombre_tarea. En este caso sería algo como task13_actualizar_tarjetas_genero.\
-PLACEHOLDER GITHUB_CREATE_BRANCH\
+
+![image](https://user-images.githubusercontent.com/56033933/104856178-56c50280-5911-11eb-8db1-4a62e3e00a72.png)
+
 * Clonamos el repositorio a nuestro dispositivo con:`git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina.git` \
 * Abrimos la carpeta creada con Visual Studio Code y cambiamos la branch actual a la branch que acabamos de crear. \
-PLACEHOLDER VSCODE CHANGE BRANCH
+![image](https://user-images.githubusercontent.com/56033933/104856195-72c8a400-5911-11eb-9892-1ab767a32e70.png)
 
 Ya estaría todo listo para empezar a trabajar en la implementación del incremento.
 
@@ -434,21 +438,15 @@ En la terminal de VsCode:
 * Cambiamos a la carpeta que contiene manage.py: `cd Decide-Full-Guadalfeo-Cabina/decide/`
 * Inicializamos nuestro proyecto en local: `./manage.py runserver`
 
-En este incremento podemos definir un orden a la hora de implemntar el incremento que consistiría en:
+En este incremento podemos definir un orden a la hora de implementar el incremento que consistiría en:
 Back-end, procesamiento de datos. Suele estar en los archivos ".js", en este caso "Voting.js".
 - Recoger la información sobre el género del candidato
-PLACEHOLDER CODIGO GET GENERO
 Front-end, html. Se trata como return de los archivos ".js", este caso también es en "Voting.js"
 - Mostrar en la vista y definir clase propia
-PLACEHOLDER CODIGO HTML
 -Front-end, css. Tenemos asociado un archivo ".css" por cada ".js" para tratar temas de estilo.
 - Definir estilo propio de esa clase
-PLACEHOLDER CODIGO CSS
-- Front-end, animaciones. Se tratan en los archivo ".js". "Voting.js" para esta funcionalidad.
-PLACEHOLDER CODIGO ANIMACIONES
 - Front-end, traducción. Se implementa en los archivos ".js"
 En "App.js"definimos los valores en ambos idiomas y en "Voting.js" los recogemos.
-PLACEHOLDER CODIGO TRADUCCION
 
 ### Integración y revisión
 * Movemos la tarjeta creada en Trello a la columna "Review".
