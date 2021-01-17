@@ -63,7 +63,7 @@ El motivo de la integración con estos equipos específicos fue debido al conoci
 
 La integración de nuestro subsistema con el resto ha se ha realizado en un repositorio general dentro de la organización llamado Decide-Full-Guadalfeo-General. Cada subsistema tiene una rama en la cuál han ido integrando aquellos cambios significativos que han implementado. Se concretó una fecha específica de entrega para la unión de todos los subsistemas, y mediante "Pull Request" han ido integrando el trabajo realizado dentro de la rama Develop para mitigar posibles conflictos, resolviendo los mismos mediante ramas hotfixes y finalmente subiendo todos los subsistemas unidos y en funcionamiento a la rama master.
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema
 El proyecto realizado, "Decide-Full-Guadalfeo", consiste en un sistema de votaciones orientado al mundo escolar, pero sobre todo universitario. Sirve para facilitar la elección de los delegados dentro de los centros de enseñanza, los delegados de cada curso escolar y titulación y los candidatos a la delegación de alumnos. Dentro de este sistema podemos distinguir entre dos tipos de votaciones: votaciones primarias y votaciones generales. Es un sistema donde el voto es secreto y seguro, ya que cada voto es encriptado. Es un sistema desarrollado en subsistemas llamados módulos.
 
 El Framework de Django está basado en la arquitectura [Modelo-Vista-Controlador](https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador), pero que en nuestro subsistema no afecta en gran medida ya que nos centramos en desarrollar el código ejecutado en cliente. Para ello usaremos la librería [React](https://reactjs.org/). Esta nos permite crear una vista dinámica y reactiva, es decir, que reacciona a la interacción del usuario sin tener que recargar la página a través del back-end.
@@ -119,7 +119,7 @@ Nuestro subsistema ha estado muy influenciado por "Decide-Full-Guadalfeo-Autenti
 Por otro lado hemos tenido mucho contacto con "Decide-Full-Guadalfeo-Votaciones", ya que ellos eran los que nos decían cómo debíamos almacenar la información para que ellos pudiesen enviarla y, pidiéndonos así que enviásemos datos como el sexo, edad y curso, nombrada anteriormente, todo esto encriptado, ya que esa era la información que ellos tenían que enviar desde la votación y era la que nosotros debíamos recoger, por lo tanto nos vimos obligados a adaptarnos bastante a las peticiones que ellos nos hacían.
 
  
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)(falta meter la propuesta de mejora y los pasos)
 Para la realización del proyecto debemos diferenciar entre los distintos aspectos propuestos y el desarrollo de las mismas.
 
 * **Reuniones:** Al comienzo del desarrollo del proyecto se realizaron reuniones para la decisión de los incrementos a implementar y el reparto de los mismos a los diferentes miembros del grupo. En dicha reunión se vieron que incrementos eran viables implementar y cuál era la dificultad de los mismos, decidiendo así en grupo los incrementos finales. Acto seguido decidimos tener reuniones semanales para ver el proceso y evolución de la implementación de cada integrante y plantear posibles dudas o conflictos. Todas estas reuniones se realizaron a través de la plataforma virtual "Discord", debido a la imposibilidad de las reuniones físicas. Además siempre estábamos en constante contacto a través de la plataforma "WhatsApp".
@@ -130,9 +130,15 @@ Para la realización del proyecto debemos diferenciar entre los distintos aspect
 
 * **Desarrollo de la funcionalidad:**  Una vez comenzada la tarea, esta se debe cambiar en "Trello" a la sección "Doing" y el integrante trabajará individualmente en la misma, o si no es capaz de resolverlo puede pedir ayuda a algún integrante del equipo. Este podrá ir realizando commits a su rama de los avances que vaya consiguiendo hasta la finalización de la misma.
 
-* **Desarrollo "Pull Request":** Una vez implementada la funcionalidad y completada la tarea se realizará un "Pull Request" para realizar un merge de la rama "develop" a la rama "TASKXX_nombre_funcionalidad", para resolver todos los posibles conflictos dentro de nuestra rama y que así no afecte a "develop". Una vez resueltos todos los conflictos, realizaremos "Pull Request" desde la rama "TASKXX_nombre_funcionalidad" a la rama "develop". Si encuentra conflictos o dudas a la hora de realizar "Pull Request" dentro de la rama "develop", podrá solicitar ayuda a los integrantes del grupo para entre todos poder solucionar los conflictos. Acto seguido aplicaremos "Travis". Una vez se haya realizado el merge a develop, gracias a la herramienta Travis que tenemos configurada para que se active cada vez que realizamos un merge a "develop", se realizará un análisis para comprobar lo que se acaba de subir. Travis-CI es un sistema de Integración Continua gratuita. Se puede integrar con facilidad en proyectos de GitHub, siendo un sistema que llevamos implementando durante varios años, y el cual se ejecuta automáticamente a cada push, o manualmente cuando lo deseemos. Para nuestro caso en específico, Travis lanzará todos los tests que hayamos realizado para realizar una cobertura de la aplicación, y si no existe ningún fallo nos dará el visto bueno.
+* **Desarrollo "Pull Request":** Una vez implementada la funcionalidad y completada la tarea se realizará un "Pull Request" para realizar un merge de la rama "develop" a la rama "TASKXX_nombre_funcionalidad", para resolver todos los posibles conflictos dentro de nuestra rama y que así no afecte a "develop". Una vez resueltos todos los conflictos, realizaremos "Pull Request" desde la rama "TASKXX_nombre_funcionalidad" a la rama "develop". Si encuentra conflictos o dudas a la hora de realizar "Pull Request" dentro de la rama "develop", podrá solicitar ayuda a los integrantes del grupo para entre todos poder solucionar los conflictos. 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+* **Travis-CI:** Travis es un servidor de Integración Continua gratuito asociado a nuestro repositorio de GitHub. Este se aplicará cada vez que alguien realice un push al repositorio, sea la rama que sea. Es un servidor que llevamos aplicando a lo largo de la carrera, que nos permite, sin que el desarrollador pierda tiempo, probar todas las pruebas y comprobar que el sistema funcione correctamente. Si existe algún error nos avisará del mismo, para que podamos resolverlo con rapidez.
+
+* **Codacy:** A través de Travis-CI, se lanza un análisis del código a través de los servidores de Codacy. Este análisis nos proporcionará indicadores útiles como: La cobertura de pruebas del código, posibles errores, bad smells, etc. Que nos permitirán corregir nuestro código si fuese necesario.
+
+* **Heroku:** Heroku es un servicio que nos permite desplegar nuestra aplicación en la nube de forma gratuita, como antes, a través de Travis-CI y los archivos de configuración, este despliegue se produce cada vez que hacemos un push a la rama deploy, y únicamente si los tests han sido exitosos, por lo que no se desplegará si existe algún error.
+
+### Entorno de desarrollo
 En nuestro equipo de desarrollo se han utilizado diversos entornos de desarrollo, los cuales vamos a exponer a continuación:
 
 * Hay un integrante del grupo que ha utilizado una máquina virtual para el desarrollo del proyecto, en concreto VirtualBox 6.1 con Ubuntu 20.04 live server, utilizando la versión de Python 3.8.5 como lenguaje y Visual Studio Code para programar.
@@ -218,7 +224,7 @@ KEYBITS = 256
 * A continuación, para acceder a la parte de admin de la aplicación y poder crear usuarios debemos realizar `./manage.py createsuperuser`, y completamos todos los campos
 * Y por último, para el despliegue de la aplicación aplicamos `./manage.py runserver`, sin embargo, si estamos en máquina virtual debemos escribir `./manage.py runserver 0.0.0.0:8000`. Esta se desplegará en [http://localhost:8000](http:/localhost:8000), teniendo así la aplicación corriendo, y cada vez que queramos ejecutar la aplicación  debemos aplicar dicho comando.
 
-### Gestión de incidencias (1.500 palabras aproximadamente)
+### Gestión de incidencias
 En esta apartado describiremos el proceso de gestión de incidencias, tanto las internas del equipo de desarrollo como las externas que se produzcan por petición de otro equipo o del cliente del sistema. También definiremos el proceso de gestión de “issues” o tareas por tener un tratamiento similar a través de la herramienta “Trello”.
 
 **Incidencias Internas:**
@@ -303,7 +309,7 @@ Lo más conveniente es que el texto esté compuesto por un par de palabras que d
 Además de lo explicado en la gestión de incidencias, se presentan dos posibilidades: una de ellas es solucionar el error creando una nueva rama desde main(la más recomendable) y otra es revertir el merge, aunque esta segunda opción puede dar lugar a dificultades de acceso al código de la rama anteriormente creada. Por esta razón vemos conveniente no eliminar las ramas hasta que no se esté completamente seguro de que dicha rama no será usada en el futuro. Nunca hay que olvidar que si es necesario se puede convocar una reunión urgente para solucionar este tipo de problemas. Lo más importante es que el código fuente esté lo más actualizado posible y sin errores, sobre todo en las ramas main y develop
 
 
-# Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+# Gestión de la construcción e integración continua
 
 La gestión de la construcción e integración continua es fundamental para que el desarrollo de código sea lo más **eficiente** posible, permitiendo que el desarrollador se centre en producir y obtener resultados, relegando la construcción, integración y despliegue del código en un proceso automatizado, ahorrándole gran cantidad de tiempo cada vez que genera un incremento.
 A su vez, también es responsable de que la probabilidad de que pasen desapercibidos **errores** no detectados en fases tempranas del desarrollo que provoquen grandes retrasos y problemas más adelante sea la mínima posible. Esto es aún más importante, si cabe, en equipos grandes de desarrollo, donde la integración de los componentes que forman el programa es compleja. Es por ello que surge la necesidad de automatizar en lo máximo posible este apartado.
@@ -356,12 +362,6 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Proceso definido para el despliegue
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
-
-
-
-
-
-
 
 ### Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
