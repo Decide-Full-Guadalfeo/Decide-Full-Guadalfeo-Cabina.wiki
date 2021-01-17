@@ -364,7 +364,31 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Política de nombrado e identificación de los entregables
 
 ### Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+En este apartado se simulará el proceso seguido para la implementación de un incremento o solicitud de cambio. Concretamente planteamos una solicitud que consiste en actualizar la información mostrada en las tarjetas de los candidatos en cabina votaciones. El cambio consistiría en 
+mostrar el género del candidato y se necesitaría coger el datol de género del candidato (backend), mostrarlo en la tarjeta (html y react para la traducción) con un color distinto (css).
 
+Podemos identificar tres fases en la implementación de un incremento:
+### Preparación
+Para empezar registraremos la solicitud de cambio en Trello. Utilizaremos una plantilla similar a las del resto de incrementos pero con la etiqueta correspondiente a Peticiones. 
+PLACEHOLDER SOLICITUD CAMBIO TRELLO
+Será creada en la columna "To Do".
+TRELLO COLUMNAS
+A continuación crearemos una nueva branch desde develop con el nombre taskXX_nombre_tarea. En este caso sería algo como task13_actualizar_tarjetas_genero.
+PLACEHOLDER GITHUB_CREATE_BRANCH
+Clonamos el repositorio a nuestro dispositivo con:
+`git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina.git`
+Abrimos la carpeta creada con Visual Studio Code y cambiamos la branch actual a la branch que acabamos de crear.
+PLACEHOLDER VSCODE CHANGE BRANCH
+
+Ya estaría todo listo para empezar a trabajar en la implementación del incremento.
+
+### Implementación
+Movemos la tarjeta creada en Trello a la columna "Doing" y volvemos a Visual Studio Code.
+En la terminal de VsCode:
+* Activamos el entorno python: `source egc/bin/activate`
+* Cambiamos a la carpeta que contiene manage.py: `cd Decide-Full-Guadalfeo-Cabina/decide/`
+* Inicializamos nuestro proyecto en local: `./manage.py runserver`
+En este incremento podemos definir un orden a la hora de implemntar el incremento que consistiría en:
+- Recoger la información sobre el género del candidato 
 ### Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
