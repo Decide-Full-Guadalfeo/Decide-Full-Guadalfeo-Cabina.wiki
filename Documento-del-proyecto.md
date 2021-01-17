@@ -363,21 +363,20 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
 
-### Ejercicio de propuesta de cambio
-En este apartado se simulará el proceso seguido para la implementación de un incremento o solicitud de cambio. Concretamente planteamos una solicitud que consiste en actualizar la información mostrada en las tarjetas de los candidatos en cabina votaciones. El cambio consistiría en 
-mostrar el género del candidato y se necesitaría coger el datol de género del candidato (backend), mostrarlo en la tarjeta (html y react para la traducción) con un color distinto (css).
+##  Ejercicio de propuesta de cambio
+En este apartado se simulará el proceso seguido para la implementación de un incremento o solicitud de cambio. Concretamente planteamos una solicitud que consiste en actualizar la información mostrada en las tarjetas de los candidatos en cabina votaciones.\
+El cambio consistiría en mostrar el género del candidato y se necesitaría coger el dato del género del candidato (backend), mostrarlo en la tarjeta (html y react para la traducción) con un color distinto (css).
 
 Podemos identificar tres fases en la implementación de un incremento:
 ### Preparación
-Para empezar registraremos la solicitud de cambio en Trello. Utilizaremos una plantilla similar a las del resto de incrementos pero con la etiqueta correspondiente a Peticiones. 
+Para empezar registraremos la solicitud de cambio en Trello. Utilizaremos una plantilla similar a las del resto de incrementos pero con la etiqueta correspondiente a Peticiones.\ 
 PLACEHOLDER SOLICITUD CAMBIO TRELLO
-Será creada en la columna "To Do".
-TRELLO COLUMNAS
-A continuación crearemos una nueva branch desde develop con el nombre taskXX_nombre_tarea. En este caso sería algo como task13_actualizar_tarjetas_genero.
-PLACEHOLDER GITHUB_CREATE_BRANCH
-Clonamos el repositorio a nuestro dispositivo con:
-`git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina.git`
-Abrimos la carpeta creada con Visual Studio Code y cambiamos la branch actual a la branch que acabamos de crear.
+Será creada en la columna "To Do".\
+TRELLO COLUMNAS\
+A continuación crearemos una nueva branch desde develop con el nombre taskXX_nombre_tarea. En este caso sería algo como task13_actualizar_tarjetas_genero.\
+PLACEHOLDER GITHUB_CREATE_BRANCH\
+Clonamos el repositorio a nuestro dispositivo con:`git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina.git` \
+Abrimos la carpeta creada con Visual Studio Code y cambiamos la branch actual a la branch que acabamos de crear. \
 PLACEHOLDER VSCODE CHANGE BRANCH
 
 Ya estaría todo listo para empezar a trabajar en la implementación del incremento.
@@ -406,11 +405,12 @@ En "App.js"definimos los valores en ambos idiomas y en "Voting.js" los recogemos
 PLACEHOLDER CODIGO TRADUCCION
 
 ### Integración y revisión
-Movemos la tarjeta creada en Trello a la columna "Review".
-Guardamos todos los cambios realizados y hacemos un push de nuestra branch actual al repositorio.
-En nuestro repositorio GitHub creamos una nueva "Pull Request" para mergear la rama develop en nuestra rama task13_actualizar_tarjetas_genero. Arreglamos los posibles errores y conflictos de mergeo y comprobamos de nuevo que todo funcione correctamente. Si surgiera algún fallo se arreglaría en local en la rama task13_actualizar_tarjetas_genero y solo entonces se crearía una "Pull Request" a develop. Hacemos este mergeo previo para asegurarnos de que todos los errores y conflictos que suceden son tratados fuera de develop.
-Una vez creemos esta segunda "Pull Request" con el código de nuestra rama integrado en el de develop hacemos un merge a develop y ya estaría terminado el incremento.
-Por último, se mueve la tarjeta de Trello a la columna "Done".
+* Movemos la tarjeta creada en Trello a la columna "Review".
+* Guardamos todos los cambios realizados y hacemos un push de nuestra branch actual al repositorio.
+* En nuestro repositorio GitHub creamos una nueva "Pull Request" para mergear la rama develop en nuestra rama task13_actualizar_tarjetas_genero. Arreglamos los posibles errores y conflictos de mergeo y comprobamos de nuevo que todo funcione correctamente. 
+* Si surgiera algún fallo se arreglaría en local en la rama task13_actualizar_tarjetas_genero y solo entonces se crearía una "Pull Request" a develop. Hacemos este mergeo previo para asegurarnos de que todos los errores y conflictos que suceden son tratados fuera de develop.
+* Con esta segunda "Pull Request" creada con el código de nuestra rama integrado en el de develop hacemos un merge a develop y ya estaría terminado el incremento.
+* Por último, se mueve la tarjeta de Trello a la columna "Done".
 
 ### Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
