@@ -39,19 +39,23 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama) | 52 | 17 | 314 | 6 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
-[Cobo Guerrero, José Manuel](https://github.com/CoboJose) | HH | 5 | 354 | 7 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
-[Doblado Herrero, Carlos](https://github.com/cardobherUS) | HH | 11 | 237 | 6 | 7,7 | CSS + HTML base + Animaciones envío votación + Alertas de votaciones + Cambio de Idioma + Documentación.
-[Ponce Melero, Miguel](https://github.com/miguelponce82) | HH | 9 | 209 | 7 | 3,2 |  CSS, HTML base, Popups de guía de usuario,Vista de las votaciones, y documentación
-[Quintela Vela, Francisco José](https://github.com/FranQuintela) | HH | 12 | YY | 6 | 12,7 | Descripción breve 
-**TOTAL** | tHH  | 54 | tYY | 32 | 42 | Descripción breve 
+[Aguilar Alhama, Álvaro](https://github.com/AlvaroAlhama) | 62 | 57 | 314 | 6 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
+[Cobo Guerrero, José Manuel](https://github.com/CoboJose) | 58 | 54 | 354 | 7 | 9,2 | Configurar y adaptar proyecto a React + traducir de VUE a React + implementación y supervisión de funcionalidades en React + Documentación
+[Doblado Herrero, Carlos](https://github.com/cardobherUS) | 45 | 13 | 237 | 6 | 7,7 | CSS + HTML base + Animaciones envío votación + Alertas de votaciones + Cambio de Idioma + Documentación.
+[Ponce Melero, Miguel](https://github.com/miguelponce82) | 43 | 16 | 209 | 7 | 3,2 |  CSS, HTML base, Popups de guía de usuario,Vista de las votaciones, y documentación
+[Quintela Vela, Francisco José](https://github.com/FranQuintela) | 48 | 31 | 410 | 6 | 12,7 | CSS + HTML base + animaciones cartas + vista de listado de votaciones + layout de la página + cambio de idioma
+**TOTAL** | 256  | 188 | 1524 | 32 | 42 |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): Se ha seguido la siguiente estrategia. Una vez acabo el proyecto se han contado las líneas nuevas que no existían antes en el pproyecto que cada integrante ha escrito. A su vez, si una gran parte del código tuvo que ser borrado por diferentes razones, nos fuimos a una rama anterior a esta y contamos las líneas escritas.
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+* Horas: hemos recogido las horas de cada integrante en el siguiente [excel](https://docs.google.com/spreadsheets/d/10TuEKuoisf-S_Ptem4jmZ3RZvS_7pjST2uj46LV_XP8/edit?usp=sharing).
+* Commits: Podemos apreciar el número de commits en la siguiente imagen, gracias al comando `git shortlog -s -n --all --no-merges`. 
+
+![image](https://user-images.githubusercontent.com/56033933/104858277-2c2d7680-591e-11eb-9c4d-151ceaf3ef6b.png)  
+
+* LoC (líneas de código): Se ha seguido la siguiente estrategia. Una vez acabo el proyecto se han contado las líneas nuevas que no existían antes en el pproyecto que cada integrante ha escrito. A su vez, si una gran parte del código tuvo que ser borrado por diferentes razones, nos fuimos a una rama anterior a esta y contamos las líneas escritas.
+* Test: hemos dividido los test por integrante del equipo, estando los tests de selenium con el nombre "test_nombre_selenium" y los tests de vista con el nombre "test_nombre".
+* Issues: Los issues asociados a cada integrante, se podrán ver en el siguiente [enlace de Trello](https://trello.com/b/CWEBmZns/egc).
+* Incremento: El incremento de cada alumno se puede observar en el issue asociado, ya que cada uno contiene una pequeña descripción en el título.
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado: 
