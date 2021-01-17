@@ -1,9 +1,7 @@
 ## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+-completar-
 
 ### Indicadores del proyecto
-
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -14,11 +12,13 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Quintela Vela, Francisco José](https://github.com/FranQuintela) | 48 | 31 | 410 | 6 | 12,7 | CSS + HTML base + animaciones cartas + vista de listado de votaciones + layout de la página + cambio de idioma
 **TOTAL** | 256  | 188 | 1524 | 32 | 42 |
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
 * Horas: hemos recogido las horas de cada integrante en el siguiente [excel](https://docs.google.com/spreadsheets/d/10TuEKuoisf-S_Ptem4jmZ3RZvS_7pjST2uj46LV_XP8/edit?usp=sharing).
-* Commits: Podemos apreciar el número de commits en la siguiente imagen, gracias al comando `git shortlog -s -n --all --no-merges`. 
+* Commits: Podemos apreciar el número de commits en la _Imagen 1_, gracias al comando `git shortlog -s -n --all --no-merges`. 
 
-![image](https://user-images.githubusercontent.com/56033933/104858277-2c2d7680-591e-11eb-9c4d-151ceaf3ef6b.png)  
+
+![image](https://user-images.githubusercontent.com/56033933/104858277-2c2d7680-591e-11eb-9c4d-151ceaf3ef6b.png)
+
+Imagen 1
 
 * LoC (líneas de código): Se ha seguido la siguiente estrategia. Una vez acabo el proyecto se han contado las líneas nuevas que no existían antes en el pproyecto que cada integrante ha escrito. A su vez, si una gran parte del código tuvo que ser borrado por diferentes razones, nos fuimos a una rama anterior a esta y contamos las líneas escritas.
 * Test: hemos dividido los test por integrante del equipo, estando los tests de selenium con el nombre "test_nombre_selenium" y los tests de vista con el nombre "test_nombre".
@@ -42,9 +42,12 @@ El Framework de Django está basado en la arquitectura [Modelo-Vista-Controlador
 Dado que configurar una instalación corriente de Node (necesario para React) con Django sin que surjan innumerables conflictos, y dificulten la integración continua, se apostó por utilizar React a través de un CDN, es decir, cuando un usuario carga la página, también obtiene el código que compone React y otros componentes necesarios de un servidor externo. Aunque esta configuración inicial fue tediosa y compleja, nos ahorro muchos problemas de integración en el futuro.
 Para obtener los datos necesarios para que nuestra vista funcione, se siguieron dos estrategias:
 * Se utilizo la capacidad de django de transmitir datos directamente a al template, por ejemplo, accediendo a los datos de la votación a través de esta funcionalidad.
-* Se utilizó la capacidad de Django para actuar también como una API, es decir, realizamos llamadas asíncronas al servidor, que otros grupos implementaron, para traer los datos necesarios, como por ejemplo los géneros de las personas a las que se votan. Un ejemplo de este proceso se puede ver en la Imagen X, aunque cambiando el método GET por POST. Esta estrategia también la utilizamos para enviar los datos introducidos por el usuario en nuestra vista.
+* Se utilizó la capacidad de Django para actuar también como una API, es decir, realizamos llamadas asíncronas al servidor, que otros grupos implementaron, para traer los datos necesarios, como por ejemplo los géneros de las personas a las que se votan. Un ejemplo de este proceso se puede ver en la Imagen 2, aunque cambiando el método GET por POST. Esta estrategia también la utilizamos para enviar los datos introducidos por el usuario en nuestra vista.
+
+\
 ![REST call]( https://miro.medium.com/max/1172/1*HSiyldPgmLzQv_rOd55inw.png)
-Imagen x 
+
+Imagen 2 
 
 Este sistema lo componen 8 módulos completamente independientes, pero están conectados entre sí mediante el uso de APIs. Para este proyecto hemos implementado mejoras en 4 de ellos, los cuales han sido "Autenticación", "Votaciones", "Cabina de Votación" y "Visualización de Votaciones". A continuación vamos a explicar el funcionamiento de cada módulo, adquirido a partir de [este enlace](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md).
 
@@ -215,17 +218,24 @@ Además de esto consideramos varios procesos de gestión de incidencias en funci
 
 * Incidencia externa: pueden ser de cualquier tipo de gravedad pero estos dependen de la integración con otro módulo distinto al nuestro.
 * Proceso: se realizará el mismo proceso que en las otras incidencias en función de la gravedad considerada y se informará a uno de los representantes del equipo para que se la comunique al equipo responsable del módulo afectado.
+Todo podemos observarlo en la Imagen 3
 
 ![image](https://user-images.githubusercontent.com/56033933/104839897-80a40800-58c4-11eb-823f-826ff0dee9c9.png)
+
+Imagen 3
 
 **Incidencias externas:.**
 Consideramos incidencias externas aquellas que surgen fuera de nuestro equipo de desarollo, ya sea desde los equipos responsables de otros módulos o del cliente del sistema.
 El procedimiento es similar al de las incidencias externas a excepción de algunos detalles:
 Todas las incidencias registradas deben ser etiquetadas también como “Integración” si surgen de la incompatibilidad con otros módulos o como “Peticiones” si surgen del cliente.
 Todas las incidencias externas deben ser comunicadas a los representantes del equipo para gestionar la comunicación con los otros módulos correctamente.    
+Esta incidencia podemos observarla en la Imagen 4
+
 
 ![image](https://user-images.githubusercontent.com/56033933/104839973-e7c1bc80-58c4-11eb-8bc3-f0858aacd85b.png)
  
+Imagen 4
+
 **Tareas:**
 Para la gestión de las tareas se utiliza un modelo de tablero Kanban a través de la herramienta Trello, con una distribución típica de columnas de nombre “Backlog”, “To Do”, “Doing”, “Review” y “Done”.
 * “Backlog”: se utiliza como punto de referencia de los incrementos pues contiene el equivalente a las tareas épicas de Scrum. 
@@ -233,10 +243,14 @@ Para la gestión de las tareas se utiliza un modelo de tablero Kanban a través 
 * “Doing”: una tarea en esta columna quiere decir que está siendo desarrollada actualmente, en el momento en que se termina debe pasar inmediatamente a “Review” para no entorpecer la visión general del estado del proyecto. También puede pasar a “Review” si la tarea está bloqueada, tanto por dependencias con otras o por incapacidad del desarrollador.
 * “Review”: las tareas en este estado tienen dos opciones, volver al estado anterior si se considera que no ha cumplido la funcionalidad establecida o pasar al estado “Done” si el equipo o el encargado de revisar dicha tarea considera que cumple correctamente lo esperado.
 * “Done”: este es el estado final, representa una tarea terminada, revisada y aprobada. En caso de que sea necesario cambiar algo relacionado con una tarea en “Done” debería crearse otra tarea asociada a ésta pero en ningún caso cambiarla a un estado previo.
+Este proceso podemos observarlo en la Imagen 5.
+
 
 ![image](https://user-images.githubusercontent.com/56033933/104839760-8c42ff00-58c3-11eb-9bda-462c61107caf.png)
 
-# Gestión del código fuente (1500 palabras)
+Imagen 5
+
+# Gestión del código fuente
 **Organización Decide-Full-Guadalfeo:**
 Una clara organización del código fuente es vital para el desarrollo del proyecto, ya que somos parte de un grupo bastante amplio, compuesto de un total de 22 personas, por lo que es necesario una herramienta de compartición de código, en la que todos los integrantes de cada grupo de trabajo sean capaces de, al menos, poder estar al día de las operaciones realizadas por los demás grupos. Por ello, entre todos los grupos hemos acordado usar Git, una de las herramientas más populares de compartición de código, para la gestión del código fuente.
 
@@ -278,7 +292,7 @@ El [segundo enlace](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalf
 Lo más conveniente es que el texto esté compuesto por un par de palabras que describan el cambio realizado. En principio no hay restricciones de lenguaje, aunque es preferible que sea en español o inglés para mejor comprensión, además de evitar las palabras malsonantes.
 
 **¿Qué hacer si surgen errores o problemas en develop o main?:**
-Además de lo explicado en la gestión de incidencias, se presentan dos posibilidades: una de ellas es solucionar el error creando una nueva rama desde main(la más recomendable) y otra es revertir el merge, aunque esta segunda opción puede dar lugar a dificultades de acceso al código de la rama anteriormente creada. Por esta razón vemos conveniente no eliminar las ramas hasta que no se esté completamente seguro de que dicha rama no será usada en el futuro. Nunca hay que olvidar que si es necesario se puede convocar una reunión urgente para solucionar este tipo de problemas. Lo más importante es que el código fuente esté lo más actualizado posible y sin errores, sobre todo en las ramas main y develop
+Además de lo explicado en la gestión de incidencias, se presentan dos posibilidades: una de ellas es solucionar el error creando una nueva rama desde main(la más recomendable) y otra es revertir el merge, aunque esta segunda opción puede dar lugar a dificultades de acceso al código de la rama anteriormente creada. Por esta razón vemos conveniente no eliminar las ramas hasta que no se esté completamente seguro de que dicha rama no será usada en el futuro. Nunca hay que olvidar que si es necesario se puede convocar una reunión urgente para solucionar este tipo de problemas. Lo más importante es que el código fuente esté lo más actualizado posible y sin errores, sobre todo en las ramas main y develop.
 
 
 # Gestión de la construcción e integración continua
@@ -306,14 +320,15 @@ En resumen, cuando un desarrollador haya realizado un incremento funcional, har�
 3. Ejecutar las pruebas.
 4. Desplegar el proyecto si así estuviese indicado.
 
-Todo el proceso de integración continua se puede visualizar de manera resumida en la Figura X.
+Todo el proceso de integración continua se puede visualizar de manera resumida en la Imagen 6.
 
 ![Integración Continua](https://xurxodev.com/content/images/2016/02/Continuous-Integration.png)
-*Figura X*
+
+Imagen 6
 
 En nuestro equipo se utilizaron las siguientes técnicas y herramientas:
 1. El **repositorio central de código** está presente en **GitHub**, donde los desarrolladores realizarán los commits y obtendrán el código fuente y otros artefactos, como el servidor de integración continua. En este repositorio no se incluirán aquellos archivos que solo se usen para la configuración del entorno local, ya que depende de cada desarrollador y podría generar conflictos. Para ello se utiliza el archivo *“.gitignore”*, donde se establece que debe ser ignorado por git, como por ejemplo el ya mencionado *‘local_settings.py’*.
-2. **El servidor de integración continua** será proporcionado por **Travis CI**, que estará vinculado con el repositorio de GitHub, y en el momento que detecte un cambio ejecutará una build de manera automática. Esta build dependerá de los archivos *“travis_local_settings”* y *‘travis.yml’*, que contendrá las instrucciones que debe seguir. Entre ellas, por ejemplo, la configuración del entorno, la instalación de las dependencias necesarias, la ejecución de pruebas, etc., como se puede ver en la imagen X. Si todo el **proceso** es correcto, la **build** será **exitosa**, pero si falla alguna prueba o no se ha podido realizar algún comando, la build habrá **fallado**. Todo esto será notificado al desarrollador a través de correo electrónico, y también podrá consultarse en el commit correspondiente en GitHub. Cabe mencionar que durante parte del desarrollo no se utilizó Travis ya que se agotaron los créditos gratuitos del proyecto, por lo que tuvimos que migrar a Travis .org, la versión gratuita.
+2. **El servidor de integración continua** será proporcionado por **Travis CI**, que estará vinculado con el repositorio de GitHub, y en el momento que detecte un cambio ejecutará una build de manera automática. Esta build dependerá de los archivos *“travis_local_settings”* y *‘travis.yml’*, que contendrá las instrucciones que debe seguir. Entre ellas, por ejemplo, la configuración del entorno, la instalación de las dependencias necesarias, la ejecución de pruebas, etc. Si todo el **proceso** es correcto, la **build** será **exitosa**, pero si falla alguna prueba o no se ha podido realizar algún comando, la build habrá **fallado**. Todo esto será notificado al desarrollador a través de correo electrónico, y también podrá consultarse en el commit correspondiente en GitHub. Cabe mencionar que durante parte del desarrollo no se utilizó Travis ya que se agotaron los créditos gratuitos del proyecto, por lo que tuvimos que migrar a Travis .org, la versión gratuita.
 3. De manera adicional, al ejecutar las pruebas se generará un archivo con la cobertura de estas, y entre otra información será enviado a un servidor de **Codacy**, que analizará la cobertura y calidad del código de manera automática.
 4. Por último, si esta build pertenece a la Branch **“deploy”**, se desplegará en **Heroku** la aplicación. Para ello, Travis realizará un comando que ejecutará en Heroku el proceso de despliegue. En este Heroku trae el código de GitHub de la rama correspondiente, y desplegará según las instrucciones disponibles en *“Procfile”*, *“runtime.txt”*, y el apartado correspondiente a Heroku en *"settings.py"*. Por ejemplo, en Procfile indicamos que debe cargar la base de datos con datos de prueba proporcionados, de esta manera podrá ser probada inmediatamente. Este proceso solo ocurrirá si la build es exitosa, por lo que no se desplegará en caso de que las pruebas no sean superadas.
 
@@ -328,10 +343,7 @@ De esta manera, nos aseguramos de que la calidad e integridad del código sea sa
 
 # Gestión de liberaciones, despliegue y entregas 
  
-
 Llega un momento en el que hay que mostrar los avances realizados a lo largo de todo el sprint, además de desplegar el proyecto para que el público pueda acceder a este. Para ello definimos estos procesos que se realizarán al final del sprint: 
-
- 
 
 ### Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto 
 
@@ -368,7 +380,7 @@ Una vez este toda esa parte completada, se podría decir que el código fuente e
 
 Con el código fuente ya enviado, se comprobará que los aspectos de despliegue, mostrado anteriormente también, se revisaran y, si funcionan correctamente se incluirán en la documentación del proyecto. Luego, el diario del equipo, la documentación y la wiki del proyecto se revisarán para comprobar que no ha ocurrido ninguna dificultad en la creación de los mismos, y que todo lo que está escrito en esta se ha cumplido. 
 
- Posteriormente se realizará el video de presentación del proyecto, donde explicaremos tanto el código fuente como el resto del proyecto realizado para que los correctores tengan una guía rápida de cómo funciona.  
+Posteriormente se realizará el video de presentación del proyecto, donde explicaremos tanto el código fuente como el resto del proyecto realizado para que los correctores tengan una guía rápida de cómo funciona.  
 
 Finalmente se realizará en la entrega de los documentos, que como el profesorado indica en la wiki de la asignatura se realizará en la enseñanza virtual antes del 18 de enero de 2021 a las 10:00 horas, si este entregable no se envía antes de esa fecha y hora prevista, se considerará como no enviado. 
 
@@ -376,11 +388,10 @@ Política de nombrado e identificación de los entregables
 
  El contenido del entregable está dividido en 3 partes, cada una nombrada de la manera aquí indicada para que no haya confusión por parte de los correctores: 
 
-* Presentación del proyecto: La grabación del vídeo de unos 10 minutos en el que se explica cómo funciona el proyecto y se hace una guía de uso de la página web. El nombre será:(XXXXXX) 
-
 * Código fuente: Todo el código creado para el entregable, enviado en formato .zip y de nombre (XXXX.zip) 
 
-* la documentación: escrita como readme.txt, que da información sobre lo escrito y un enlace a la wiki del código en github, que contendrá el acta de constitución con los objetivos, bases, riesgos y resolución de conflictos; diario del equipo, con la información a cerca de todas las actas de reunión que ha tenido el equipo; el modelo de portada, con los enlaces importantes y miembros del equipo; y documento del proyecto con toda la información acerca del mismo  
+* La documentación: escrita como readme.txt, que da información sobre lo escrito y un enlace a la wiki del código en GitHub, que contendrá el acta de constitución con los objetivos, bases, riesgos y resolución de conflictos; diario del equipo, con la información a cerca de todas las actas de reunión que ha tenido el equipo; el modelo de portada, con los enlaces importantes y miembros del equipo; y documento del proyecto con toda la información acerca del mismo. Se añadirá el enlace del video dentro de un enlace de la wiki.
+
 ##  Ejercicio de propuesta de cambio
 En este apartado se simulará el proceso seguido para la implementación de un incremento o solicitud de cambio. Concretamente planteamos una solicitud que consiste en actualizar la información mostrada en las tarjetas de los candidatos en cabina votaciones.\
 El cambio consistiría en mostrar el género del candidato y se necesitaría coger el dato del género del candidato (backend), mostrarlo en la tarjeta (html y react para la traducción) con un color distinto (css).
@@ -388,18 +399,28 @@ El cambio consistiría en mostrar el género del candidato y se necesitaría cog
 Podemos identificar tres fases en la implementación de un incremento:
 ### Preparación
 * Para empezar registraremos la solicitud de cambio en Trello. Utilizaremos una plantilla similar a las del resto de incrementos pero con la etiqueta correspondiente a Peticiones.\ 
+Podemos observarlo en la Imagen 7
 
 ![image](https://user-images.githubusercontent.com/56033933/104856163-41e86f00-5911-11eb-9cbd-a4350bec0004.png)
+
+Imagen 7
 
 * Será creada en la columna "To Do".\
 TRELLO COLUMNAS\
 * A continuación crearemos una nueva branch desde develop con el nombre taskXX_nombre_tarea. En este caso sería algo como task13_actualizar_tarjetas_genero.\
+Podemos observarlo en la Imagen 8.
 
 ![image](https://user-images.githubusercontent.com/56033933/104856178-56c50280-5911-11eb-8db1-4a62e3e00a72.png)
 
+Imagen 8
+
 * Clonamos el repositorio a nuestro dispositivo con:`git clone https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina.git` \
 * Abrimos la carpeta creada con Visual Studio Code y cambiamos la branch actual a la branch que acabamos de crear. \
+Como podemos observar en la Imagen 9
+
 ![image](https://user-images.githubusercontent.com/56033933/104856195-72c8a400-5911-11eb-9892-1ab767a32e70.png)
+
+Imagen 9
 
 Ya estaría todo listo para empezar a trabajar en la implementación del incremento.
 
