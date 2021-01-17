@@ -230,8 +230,7 @@ Además de esto consideramos varios procesos de gestión de incidencias en funci
 * Incidencia externa: pueden ser de cualquier tipo de gravedad pero estos dependen de la integración con otro módulo distinto al nuestro.
 * Proceso: se realizará el mismo proceso que en las otras incidencias en función de la gravedad considerada y se informará a uno de los representantes del equipo para que se la comunique al equipo responsable del módulo afectado.
 
-
-PLACEHOLDER EJEMPLOS DE INCIDENCIAS 
+![image](https://user-images.githubusercontent.com/56033933/104839897-80a40800-58c4-11eb-823f-826ff0dee9c9.png)
 
 **Incidencias externas:.**
 Consideramos incidencias externas aquellas que surgen fuera de nuestro equipo de desarollo, ya sea desde los equipos responsables de otros módulos o del cliente del sistema.
@@ -239,8 +238,8 @@ El procedimiento es similar al de las incidencias externas a excepción de algun
 Todas las incidencias registradas deben ser etiquetadas también como “Integración” si surgen de la incompatibilidad con otros módulos o como “Peticiones” si surgen del cliente.
 Todas las incidencias externas deben ser comunicadas a los representantes del equipo para gestionar la comunicación con los otros módulos correctamente.    
 
-PLACEHOLDER EJEMPLOS DE INCIDENCIAS 
-
+![image](https://user-images.githubusercontent.com/56033933/104839973-e7c1bc80-58c4-11eb-8bc3-f0858aacd85b.png)
+ 
 **Tareas:**
 Para la gestión de las tareas se utiliza un modelo de tablero Kanban a través de la herramienta Trello, con una distribución típica de columnas de nombre “Backlog”, “To Do”, “Doing”, “Review” y “Done”.
 * “Backlog”: se utiliza como punto de referencia de los incrementos pues contiene el equivalente a las tareas épicas de Scrum. 
@@ -249,8 +248,7 @@ Para la gestión de las tareas se utiliza un modelo de tablero Kanban a través 
 * “Review”: las tareas en este estado tienen dos opciones, volver al estado anterior si se considera que no ha cumplido la funcionalidad establecida o pasar al estado “Done” si el equipo o el encargado de revisar dicha tarea considera que cumple correctamente lo esperado.
 * “Done”: este es el estado final, representa una tarea terminada, revisada y aprobada. En caso de que sea necesario cambiar algo relacionado con una tarea en “Done” debería crearse otra tarea asociada a ésta pero en ningún caso cambiarla a un estado previo.
 
-PLACEHOLDER EJEMPLOS DE TAREA 
-
+![image](https://user-images.githubusercontent.com/56033933/104839760-8c42ff00-58c3-11eb-9bda-462c61107caf.png)
 
 ### Gestión del código fuente (1500 palabras)
 **Organización Decide-Full-Guadalfeo:**
