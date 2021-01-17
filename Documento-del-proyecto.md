@@ -285,6 +285,18 @@ Un ejemplo de pull request realizada y mergeada sería el siguiente:
 https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/pull/63
 Finalmente se comprobará que funciona sin problemas en conjunto con el resto del código existente en develop
 
+**Commits:**
+Nuestra prioridad es mantener siempre el código lo más actualizado posible, y por esta razón creemos necesario hacer continuamente commits del código, y hemos decidido que hay que hacer al menos uno al final de cada día de trabajo.
+Además, se pueden realizar commits en cualquier momento si el desarrollador piensa que ha terminado alguna tarea o simplemente quiere mostrar sus avances. 
+Por otro lado, a la hora de hacer el texto de los commits las únicas restricciones que ponemos son buscar la mayor brevedad del texto y que el texto tenga que ver con los cambios realizados. Un par de ejemplos de commits bien realizados son:
+En el [primer enlace](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/commit/fb804c8754bebf8af37b32de1d8d6710875efab7) hay un un commit con un texto muy breve que explica que ha terminado la funcionalidad.
+El [segundo enlace](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/commit/b8f22addc8ebfbb6629d87d45878f5e4d5e234c5) es un commit en el que se realiza un avance en el css del código.
+Lo más conveniente es que el texto esté compuesto por un par de palabras que describan el cambio realizado. En principio no hay restricciones de lenguaje, aunque es preferible que sea en español o inglés para mejor comprensión, además de evitar las palabras malsonantes.
+
+**¿Qué hacer si surgen errores o problemas en develop o main?:**
+Además de lo explicado en la gestión de incidencias, se presentan dos posibilidades: una de ellas es solucionar el error creando una nueva rama desde main(la más recomendable) y otra es revertir el merge, aunque esta segunda opción puede dar lugar a dificultades de acceso al código de la rama anteriormente creada. Por esta razón vemos conveniente no eliminar las ramas hasta que no se esté completamente seguro de que dicha rama no será usada en el futuro. Nunca hay que olvidar que si es necesario se puede convocar una reunión urgente para solucionar este tipo de problemas. Lo más importante es que el código fuente esté lo más actualizado posible y sin errores, sobre todo en las ramas main y develop
+
+
 # Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 
 La gestión de la construcción e integración continua es fundamental para que el desarrollo de código sea lo más **eficiente** posible, permitiendo que el desarrollador se centre en producir y obtener resultados, relegando la construcción, integración y despliegue del código en un proceso automatizado, ahorrándole gran cantidad de tiempo cada vez que genera un incremento.
@@ -341,16 +353,6 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 
 
 
-**Commits:**
-Nuestra prioridad es mantener siempre el código lo más actualizado posible, y por esta razón creemos necesario hacer continuamente commits del código, y hemos decidido que hay que hacer al menos uno al final de cada día de trabajo.
-Además, se pueden realizar commits en cualquier momento si el desarrollador piensa que ha terminado alguna tarea o simplemente quiere mostrar sus avances. 
-Por otro lado, a la hora de hacer el texto de los commits las únicas restricciones que ponemos son buscar la mayor brevedad del texto y que el texto tenga que ver con los cambios realizados. Un par de ejemplos de commits bien realizados son:
-En el [primer enlace](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/commit/fb804c8754bebf8af37b32de1d8d6710875efab7) hay un un commit con un texto muy breve que explica que ha terminado la funcionalidad.
-El [segundo enlace](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina/commit/b8f22addc8ebfbb6629d87d45878f5e4d5e234c5) es un commit en el que se realiza un avance en el css del código.
-Lo más conveniente es que el texto esté compuesto por un par de palabras que describan el cambio realizado. En principio no hay restricciones de lenguaje, aunque es preferible que sea en español o inglés para mejor comprensión, además de evitar las palabras malsonantes.
-
-**¿Qué hacer si surgen errores o problemas en develop o main?:**
-Además de lo explicado en la gestión de incidencias, se presentan dos posibilidades: una de ellas es solucionar el error creando una nueva rama desde main(la más recomendable) y otra es revertir el merge, aunque esta segunda opción puede dar lugar a dificultades de acceso al código de la rama anteriormente creada. Por esta razón vemos conveniente no eliminar las ramas hasta que no se esté completamente seguro de que dicha rama no será usada en el futuro. Nunca hay que olvidar que si es necesario se puede convocar una reunión urgente para solucionar este tipo de problemas. Lo más importante es que el código fuente esté lo más actualizado posible y sin errores, sobre todo en las ramas main y develop
 
 
 
