@@ -388,7 +388,29 @@ En la terminal de VsCode:
 * Activamos el entorno python: `source egc/bin/activate`
 * Cambiamos a la carpeta que contiene manage.py: `cd Decide-Full-Guadalfeo-Cabina/decide/`
 * Inicializamos nuestro proyecto en local: `./manage.py runserver`
+
 En este incremento podemos definir un orden a la hora de implemntar el incremento que consistiría en:
-- Recoger la información sobre el género del candidato 
+Back-end, procesamiento de datos. Suele estar en los archivos ".js", en este caso "Voting.js".
+- Recoger la información sobre el género del candidato
+PLACEHOLDER CODIGO GET GENERO
+Front-end, html. Se trata como return de los archivos ".js", este caso también es en "Voting.js"
+- Mostrar en la vista y definir clase propia
+PLACEHOLDER CODIGO HTML
+-Front-end, css. Tenemos asociado un archivo ".css" por cada ".js" para tratar temas de estilo.
+- Definir estilo propio de esa clase
+PLACEHOLDER CODIGO CSS
+- Front-end, animaciones. Se tratan en los archivo ".js". "Voting.js" para esta funcionalidad.
+PLACEHOLDER CODIGO ANIMACIONES
+- Front-end, traducción. Se implementa en los archivos ".js"
+En "App.js"definimos los valores en ambos idiomas y en "Voting.js" los recogemos.
+PLACEHOLDER CODIGO TRADUCCION
+
+### Integración y revisión
+Movemos la tarjeta creada en Trello a la columna "Review".
+Guardamos todos los cambios realizados y hacemos un push de nuestra branch actual al repositorio.
+En nuestro repositorio GitHub creamos una nueva "Pull Request" para mergear la rama develop en nuestra rama task13_actualizar_tarjetas_genero. Arreglamos los posibles errores y conflictos de mergeo y comprobamos de nuevo que todo funcione correctamente. Si surgiera algún fallo se arreglaría en local en la rama task13_actualizar_tarjetas_genero y solo entonces se crearía una "Pull Request" a develop. Hacemos este mergeo previo para asegurarnos de que todos los errores y conflictos que suceden son tratados fuera de develop.
+Una vez creemos esta segunda "Pull Request" con el código de nuestra rama integrado en el de develop hacemos un merge a develop y ya estaría terminado el incremento.
+Por último, se mueve la tarjeta de Trello a la columna "Done".
+
 ### Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
