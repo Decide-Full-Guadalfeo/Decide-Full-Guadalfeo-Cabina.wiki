@@ -71,7 +71,8 @@ Dado que configurar una instalación corriente de Node (necesario para React) co
 Para obtener los datos necesarios para que nuestra vista funcione, se siguieron dos estrategias:
 * Se utilizo la capacidad de django de transmitir datos directamente a al template, por ejemplo, accediendo a los datos de la votación a través de esta funcionalidad.
 * Se utilizó la capacidad de Django para actuar también como una API, es decir, realizamos llamadas asíncronas al servidor, que otros grupos implementaron, para traer los datos necesarios, como por ejemplo los géneros de las personas a las que se votan. Un ejemplo de este proceso se puede ver en la Imagen X, aunque cambiando el método GET por POST. Esta estrategia también la utilizamos para enviar los datos introducidos por el usuario en nuestra vista.
-¡[REST call]( https://miro.medium.com/max/1172/1*HSiyldPgmLzQv_rOd55inw.png) 
+![REST call]( https://miro.medium.com/max/1172/1*HSiyldPgmLzQv_rOd55inw.png)
+Imagen x 
 
 Este sistema lo componen 8 módulos completamente independientes, pero están conectados entre sí mediante el uso de APIs. Para este proyecto hemos implementado mejoras en 4 de ellos, los cuales han sido "Autenticación", "Votaciones", "Cabina de Votación" y "Visualización de Votaciones". A continuación vamos a explicar el funcionamiento de cada módulo, adquirido a partir de [este enlace](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md).
 
