@@ -14,11 +14,11 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 * [Quintela Vela, Francisco José](https://github.com/FranQuintela)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
+* Total de reuniones: 23
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: TRV
+* Total de reuniones virtuales: 23
 * Total de tiempo empleado en reuniones presenciales: 0h
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de tiempo empleado en reuniones virtuales: 30h
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2020-01
