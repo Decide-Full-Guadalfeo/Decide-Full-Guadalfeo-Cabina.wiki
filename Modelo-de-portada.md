@@ -13,8 +13,7 @@
 ## Enlaces de interés:
 * [Repositorio del código del subsistema Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina) 
 * [Repositorio del código de Decide-Full-Guadalfeo](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-General)
-* [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [sistema desplegado](https://decide-full-guadalfeo-cabina.herokuapp.com/) 
+* usuario: admin
+* contaseña: admin123
 
